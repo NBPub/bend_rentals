@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-11-27. 126 listings from 16 companies. Every source answered.
+Latest run: 2026-11-28. 127 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,22 @@ Latest run: 2026-11-27. 126 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-20 to 2026-11-27. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-21 to 2026-11-28. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-11-28
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Lifestyles | 1 | 0 |
+
+<details>
+<summary>1 listing</summary>
+
+- added: [1550 NW Milwaukee Ave. C-10, Bend, OR 97703](https://lifestylesrealty.appfolio.com/listings/detail/1c7c0fbb-1afe-4f3c-b957-ac6c6d68bf28) ($1645, 2 BR, 1 BA, Lifestyles)
+
+</details>
 
 ### 2026-11-27
 
@@ -98,27 +111,6 @@ No listings added or removed since 2026-11-25.
 <summary>1 listing</summary>
 
 - added: [3867 NE Petrosa Ave, Bend, OR 97701](https://ridgelinepropertymgmt.rentvine.com/public/listings/75) ($3150, 3 BR, 3 BA, Ridgeline)
-
-</details>
-
-### 2026-11-21
-
-| Company | Added | Removed |
-|---|---:|---:|
-| High Desert | 1 | 0 |
-| Mountain View | 2 | 0 |
-| Superior | 4 | 0 |
-
-<details>
-<summary>7 listings</summary>
-
-- added: [143 NW Revere Ave, #2, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/7cd01d10-a6af-4115-82bc-089b051c8c42) ($1595, 1 BR, 1 BA, Mountain View)
-- added: [1506 NE Covington Lane , Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/57c3131c-6fbd-457e-9a5c-ced3616213dd) ($2195, 2 BR, 2 BA, Mountain View)
-- added: [1743 SW Forest Ridge Ave. - 3, 1-5, Bend, OR 97702](https://asuperior.appfolio.com/listings/detail/919225c7-ed9f-48a5-9b2c-eda284554fc0) ($1495, 1 BR, 1 BA, Superior)
-- added: [1823 Wichita Way, Bend, OR 97701](https://asuperior.appfolio.com/listings/detail/735ea18b-d98a-4b34-b6e6-772e7582cf0f) ($1795, 2 BR, 1 BA, Superior)
-- added: [2150 NW Hill Street - 6, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/3892dbfc-2ee0-4640-bf8c-80303d811eeb) ($1895, 2 BR, 1 BA, Superior)
-- added: [2342 NW 6th St., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/e6b829d5-46f5-4a9d-ae99-7f8391a75f5a) ($4000, 4 BR, 3.5 BA, Superior)
-- added: [55650 Campsite Dr, Bend, OR 97707](https://highdesertpm.appfolio.com/listings/detail/d60b5a6d-ad1e-462f-b18a-3f560fc161cd) ($2225, 3 BR, 2.5 BA, High Desert)
 
 </details>
 
