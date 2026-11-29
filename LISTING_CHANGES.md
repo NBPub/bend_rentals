@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-11-28. 127 listings from 16 companies. Every source answered.
+Latest run: 2026-11-29. 127 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,13 @@ Latest run: 2026-11-28. 127 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-21 to 2026-11-28. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-22 to 2026-11-29. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-11-29
+
+No listings added or removed since 2026-11-28.
 
 ### 2026-11-28
 
@@ -98,19 +102,6 @@ No listings added or removed since 2026-11-25.
 - added: [1601 NW 3rd St., #2, Bend, OR 97701](https://velocitypm.appfolio.com/listings/detail/6306affc-9c5d-47ec-940d-800e67690312) ($1395, 0 BR, 1 BA, Velocity)
 - added: [206- 200 SW Summer Lake Dr , Unit 206, Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/72694b6a-56e1-4d46-89ac-a357bc27bce5) ($1795, 2 BR, 2 BA, Mt. Bachelor)
 - added: [3334 NW Bungalow Dr., Bend, OR 97703](https://velocitypm.appfolio.com/listings/detail/15208c8c-7532-422b-a200-997eb375fd4e) ($3395, 4 BR, 3 BA, Velocity)
-
-</details>
-
-### 2026-11-22
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Ridgeline | 1 | 0 |
-
-<details>
-<summary>1 listing</summary>
-
-- added: [3867 NE Petrosa Ave, Bend, OR 97701](https://ridgelinepropertymgmt.rentvine.com/public/listings/75) ($3150, 3 BR, 3 BA, Ridgeline)
 
 </details>
 
