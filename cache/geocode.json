@@ -39,6 +39,11 @@
   "lon": "-121.3008773",
   "address": "1031 SE 4th St. #22, Bend, OR 97702"
  },
+ "1034 ne rambling 1 bend or 97701": {
+  "lat": "44.0601792",
+  "lon": "-121.2672209",
+  "address": "1034 NE Rambling #1, Bend, OR 97701"
+ },
  "1039 nw ogden ave 1 bend or 97701": {
   "lat": "44.0631876",
   "lon": "-121.3268495",
@@ -389,6 +394,11 @@
   "lat": "44.064443262349",
   "lon": "-121.357829623369",
   "address": "1787 NW Fields Street, Bend, OR 97703"
+ },
+ "1813 se arborwood ave bend or 97702": {
+  "lat": "44.0374952",
+  "lon": "-121.2779970",
+  "address": "1813 SE Arborwood Ave, Bend, OR 97702"
  },
  "1821 nw iowa ave bend or 97703": {
   "lat": "44.0681984",

@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-11-29. 127 listings from 16 companies. Every source answered.
+Latest run: 2026-11-30. 126 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,29 @@ Latest run: 2026-11-29. 127 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-22 to 2026-11-29. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-23 to 2026-11-30. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-11-30
+
+| Company | Added | Removed |
+|---|---:|---:|
+| High Desert | 1 | 1 |
+| Mountain View | 0 | 1 |
+| Plus | 1 | 0 |
+| Utopia | 0 | 1 |
+
+<details>
+<summary>5 listings</summary>
+
+- added: [1034 NE Rambling #1, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/aea833bc-5b17-492d-99b6-40f3f1affc2e) ($1750, 2 BR, 1.5 BA, Plus)
+- added: [1813 SE Arborwood Ave, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/6b90193a-0b59-4216-b891-f7af612c749b) ($2695, 3 BR, 2.5 BA, High Desert)
+- removed: [1031 SE 4th St. #22, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/b06e4cbb-4cd6-460c-a787-d5ed5fd67582) ($1295, 2 BR, 1 BA, Mountain View)
+- removed: [2950 NE Nikki Court, Unit D, Bend, OR 97701](https://utopiamanagement.appfolio.com/listings/detail/2c104d57-5a1d-4dc3-9eef-a668aa79b8c3) ($1995, 3 BR, 2.5 BA, Utopia)
+- removed: [61608 SE Quill Place, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/04404e6e-0d98-424c-89b2-6422e54dfd2a) ($2395, 3 BR, 2.5 BA, High Desert)
+
+</details>
 
 ### 2026-11-29
 
@@ -89,29 +109,12 @@ No listings added or removed since 2026-11-25.
 
 </details>
 
-### 2026-11-23
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Mt. Bachelor | 1 | 0 |
-| Velocity | 2 | 0 |
-
-<details>
-<summary>3 listings</summary>
-
-- added: [1601 NW 3rd St., #2, Bend, OR 97701](https://velocitypm.appfolio.com/listings/detail/6306affc-9c5d-47ec-940d-800e67690312) ($1395, 0 BR, 1 BA, Velocity)
-- added: [206- 200 SW Summer Lake Dr , Unit 206, Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/72694b6a-56e1-4d46-89ac-a357bc27bce5) ($1795, 2 BR, 2 BA, Mt. Bachelor)
-- added: [3334 NW Bungalow Dr., Bend, OR 97703](https://velocitypm.appfolio.com/listings/detail/15208c8c-7532-422b-a200-997eb375fd4e) ($3395, 4 BR, 3 BA, Velocity)
-
-</details>
-
 ## Geocoding
 
-4 listing(s) have no coordinates and are listed below the map rather than placed on it.
+3 listing(s) have no coordinates and are listed below the map rather than placed on it.
 
 | Company | Address | Map |
 |---|---|---|
-| High Desert | 61608 SE Quill Place, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61608+SE+Quill+Place%2C+Bend%2C+OR+97702) |
 | Mt. Bachelor | 63273 SKI LANE , Unit 1, Bend, OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=63273+SKI+LANE+%2C+Unit+1%2C+Bend%2C+OR+97703) |
 | Superior | 61525 Jennifer Ln. - #3, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61525+Jennifer+Ln.+-+%233%2C+Bend%2C+OR+97702) |
 | Trailhead | 1643 NW Knoll, Bend OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=1643+NW+Knoll%2C+Bend+OR+97703) |
