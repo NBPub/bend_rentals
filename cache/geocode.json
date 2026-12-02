@@ -385,6 +385,11 @@
   "lon": "-121.2780072",
   "address": "1746 NE Janice Way, Bend, OR 97701"
  },
+ "1749 ne lotus dr 2 bend or 97701": {
+  "lat": "44.0635104",
+  "lon": "-121.2778937",
+  "address": "1749 NE Lotus Dr #2, Bend, OR 97701"
+ },
  "1754 ne lotus dr 1 bend or 97701": {
   "lat": "44.0637947",
   "lon": "-121.2782418",
@@ -469,6 +474,11 @@
   "lat": "44.0219760",
   "lon": "-121.3349880",
   "address": "19766 Clarion Avenue, Bend, OR 97702"
+ },
+ "198 sw maricopa dr unit a bend or 97702": {
+  "lat": "44.0376483",
+  "lon": "-121.3110565",
+  "address": "198 SW Maricopa Dr , Unit A , Bend, OR 97702"
  },
  "1980 ne zachary ct - pp-z1980-2 bend or 97701": {
   "lat": "44.059623782773",
@@ -890,6 +900,11 @@
   "lat": "44.0734749",
   "lon": "-121.2615628",
   "address": "2318 NE Atherton Ct., Bend, OR 97701"
+ },
+ "2320 ne holliday ave 3 bend or 97701": {
+  "lat": "44.0738910",
+  "lon": "-121.2712730",
+  "address": "2320 NE Holliday Ave. #3, Bend, OR 97701"
  },
  "2342 nw 6th st bend or 97703": {
   "lat": "44.0702178",
@@ -1343,6 +1358,11 @@
   "lon": "-121.2944417",
   "address": "61236 Dayspring Dr., Bend, OR 97701"
  },
+ "61256 desert oasis ct bend or 97702": {
+  "lat": "44.022432269421",
+  "lon": "-121.279714865678",
+  "address": "61256 Desert Oasis Ct., Bend, OR 97702"
+ },
  "61275 kristen st bend or 97702": {
   "lat": "44.02628372357",
   "lon": "-121.332252320255",
@@ -1424,6 +1444,11 @@
   "lon": "?",
   "address": "61579 Lucia St , Bend, OR 97702",
   "failed_at": "2026-09-24"
+ },
+ "61589 se alstrup bend or 97702": {
+  "lat": "44.036429336746",
+  "lon": "-121.301702385249",
+  "address": "61589 SE Alstrup, Bend, OR 97702"
  },
  "61608 se quill place bend or 97702": {
   "lat": "?",
