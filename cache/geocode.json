@@ -360,6 +360,11 @@
   "lon": "-121.461825455046",
   "address": "17127 Merganser Drive, Bend, OR 97707"
  },
+ "17161 wood duck ct bend or 97707": {
+  "lat": "43.831475785792",
+  "lon": "-121.467833149888",
+  "address": "17161 Wood Duck Ct, Bend, OR 97707"
+ },
  "1727 nw wall st 7 bend or 97703": {
   "lat": "44.0670033",
   "lon": "-121.3088656",
@@ -415,6 +420,11 @@
   "lon": "-121.2632203",
   "address": "1823 Wichita Way, Bend, OR 97701"
  },
+ "1863 nw newport hills dr bend or 97703": {
+  "lat": "44.0615961",
+  "lon": "-121.3404109",
+  "address": "1863 NW Newport Hills Dr., Bend, OR 97703"
+ },
  "1870 northeast monroe avenue bend or 97701": {
   "lat": "44.082011507958",
   "lon": "-121.277318997806",
@@ -449,6 +459,11 @@
   "lat": "44.069026900123",
   "lon": "-121.340361402949",
   "address": "1959 NW Rimrock Dr., Bend, OR 97703"
+ },
+ "19607 pine hollow bend or 97702": {
+  "lat": "44.0334563",
+  "lon": "-121.3434443",
+  "address": "19607 Pine Hollow, Bend OR 97702"
  },
  "1965 nw monterey pines - 11 bend or 97703": {
   "lat": "44.0644968",
@@ -639,6 +654,11 @@
   "lat": "44.0552948",
   "lon": "-121.3199579",
   "address": "205 NW St.Helens Place - 4, Bend, OR 97703"
+ },
+ "2050 nw deschutes pl 5 bend or 97701": {
+  "lat": "44.0700669",
+  "lon": "-121.3071626",
+  "address": "2050 NW Deschutes Pl., #5, Bend, OR 97701"
  },
  "20505 se evian ave bend or 97702": {
   "lat": "?",
@@ -1640,6 +1660,11 @@
   "lat": "44.0631851",
   "lon": "-121.3222503",
   "address": "715 NW Ogden, Bend, OR 97703"
+ },
+ "723 nw harmon blvd bend or 97703": {
+  "lat": "44.0568900",
+  "lon": "-121.3256218",
+  "address": "723 NW Harmon Blvd, Bend, OR 97703"
  },
  "73 nw tumalo bend or 97703": {
   "lat": "44.0561500",

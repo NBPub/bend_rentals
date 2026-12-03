@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-02. 126 listings from 16 companies. Every source answered.
+Latest run: 2026-12-03. 132 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,37 @@ Latest run: 2026-12-02. 126 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-24 to 2026-12-02. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-25 to 2026-12-03. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-03
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 0 | 1 |
+| High Country | 1 | 1 |
+| Lifestyles | 1 | 0 |
+| Ridgeline | 1 | 0 |
+| Superior | 1 | 0 |
+| Trailhead | 3 | 0 |
+| Velocity | 1 | 0 |
+
+<details>
+<summary>10 listings</summary>
+
+- added: [1302 NW Knoxville, Bend OR 97703](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-zales-7xw9y) ($1850, 2 BR, ? BA, Trailhead)
+- added: [17161 Wood Duck Ct, Bend, OR 97707](https://lifestylesrealty.appfolio.com/listings/detail/155428e0-1d03-4de3-96e9-946ea38de58d) ($2300, 1 BR, 1.5 BA, Lifestyles)
+- added: [1863 NW Newport Hills Dr., Bend, OR 97703](https://highcountrypropmgmt.appfolio.com/listings/detail/14354926-de00-4e3a-a8a9-1cc75496897e) ($3695, 3 BR, 2 BA, High Country)
+- added: [19607 Pine Hollow, Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-zales-nxgwl) ($7200, 3 BR, ? BA, Trailhead)
+- added: [2050 NW Deschutes Pl., #5, Bend, OR 97701](https://velocitypm.appfolio.com/listings/detail/1977f04b-e97e-4683-9ddc-7840b05a47e1) ($1400, 2 BR, 1 BA, Velocity)
+- added: [35 SW McKinley, Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-zales-x5x4g) ($1675, 2 BR, 1 BA, Trailhead)
+- added: [454 Northeast Dekalb Avenue, Bend, OR 97701](https://ridgelinepropertymgmt.rentvine.com/public/listings/10) ($1745, 2 BR, 1 BA, Ridgeline)
+- added: [723 NW Harmon Blvd, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/40807143-9011-4a5c-b4f6-1d404f1c4dcb) ($2495, 1 BR, 1.5 BA, Superior)
+- removed: [24 SW 15th St. - 23, Bend, OR 97702](https://bend.appfolio.com/listings/detail/44ee1004-90d7-4442-b771-eaef30909809) ($1095, 1 BR, 1 BA, Bend PM)
+- removed: [61256 Desert Oasis Ct., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/4e55052b-3e8c-450e-a4d3-7cbbe5b4fdc3) ($3600, 3 BR, 2.5 BA, High Country)
+
+</details>
 
 ### 2026-12-02
 
@@ -90,28 +118,6 @@ No listings added or removed since 2026-11-26.
 ### 2026-11-26
 
 No listings added or removed since 2026-11-25.
-
-### 2026-11-25
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Elevation | 0 | 2 |
-| High Country | 0 | 1 |
-| Mountain View | 1 | 2 |
-| Ridgeline | 0 | 1 |
-
-<details>
-<summary>7 listings</summary>
-
-- added: [21177 SE Golden Market Ln. - 1, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/212f07d3-b93d-4199-b391-bfe9a8f854ee) ($2595, 3 BR, 2.5 BA, Mountain View)
-- removed: [236 NW Newport Ave., Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/14fafc3c-7bbb-4921-aa3c-e699e3416080) ($3250, 4 BR, 2 BA, Mountain View)
-- removed: [312 NE 4th St. - Unit B, Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/a7ed523d-8edf-4974-aa71-a3d7e83a3d80) ($1995, 2 BR, 1 BA, High Country)
-- removed: [3867 NE Petrosa Ave, Bend, OR 97701](https://ridgelinepropertymgmt.rentvine.com/public/listings/75) ($3150, 3 BR, 3 BA, Ridgeline)
-- removed: [54 NE Cessna Dr #2, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/a9fecd69-a95e-4ff1-be47-889d5faf5b82) ($1595, 1 BR, 1 BA, Mountain View)
-- removed: [61049 Larkspur Loop, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/fd4fa7d0-e904-43c3-90d0-3712b4f929e3) ($2700, 3 BR, 2 BA, Elevation)
-- removed: [959 NE Hidden Valley Drive, Bend, OR 97701](https://elevationpropmgmt.appfolio.com/listings/detail/720a359e-86fe-4cd6-9bee-bfea6f2e3d06) ($2200, 3 BR, 2.5 BA, Elevation)
-
-</details>
 
 ## Geocoding
 
