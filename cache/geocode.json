@@ -520,6 +520,11 @@
   "lon": "-121.3295680",
   "address": "19899 Antler Point Dr., Bend, OR 97702"
  },
+ "19954 porcupine dr bend or 97702": {
+  "lat": "44.0252165",
+  "lon": "-121.3268552",
+  "address": "19954 Porcupine Dr., Bend, OR 97702"
+ },
  "1996 ne hollow tree lane bend or 97701": {
   "lat": "44.080653290069",
   "lon": "-121.274914825215",
@@ -715,6 +720,11 @@
   "lat": "44.0245401",
   "lon": "-121.2951574",
   "address": "20581 Sun Meadow Way, Bend, OR 97702"
+ },
+ "20593 se slate ave bend or 97702": {
+  "lat": "44.0313696",
+  "lon": "-121.2962862",
+  "address": "20593 SE Slate Ave., Bend, OR 97702"
  },
  "206- 200 sw summer lake dr unit 102 bend or 97702": {
   "lat": "44.0383120",
@@ -986,6 +996,11 @@
   "lon": "-121.2765074",
   "address": "2521 NE Cretia Ct, Bend, OR 97701"
  },
+ "2555 ne purcell blvd bend or 97701": {
+  "lat": "44.0746753",
+  "lon": "-121.2695399",
+  "address": "2555 NE Purcell Blvd., Bend, OR 97701"
+ },
  "2564 nw shields dr bend or 97703": {
   "lat": "44.0657242",
   "lon": "-121.3526978",
@@ -1095,6 +1110,11 @@
   "lat": "44.0466414",
   "lon": "-121.2836673",
   "address": "330 SE 15th St. #4, Bend, OR 97702"
+ },
+ "330 se 15th st 9 bend or 97702": {
+  "lat": "44.0466414",
+  "lon": "-121.2836673",
+  "address": "330 SE 15th St. #9, Bend, OR 97702"
  },
  "3334 nw bungalow dr bend or 97703": {
   "lat": "44.0864856",
@@ -1388,6 +1408,12 @@
   "lon": "-121.332252320255",
   "address": "61275 Kristen St, Bend OR 97702"
  },
+ "61304 se wizard ln 9 bend or 97702": {
+  "lat": "?",
+  "lon": "?",
+  "address": "61304 SE Wizard Ln #9, Bend, OR 97702",
+  "failed_at": "2026-12-04"
+ },
  "61320 sw blakely 5 bend or 97702": {
   "lat": "44.0282943",
   "lon": "-121.3193583",
@@ -1496,6 +1522,11 @@
   "lat": "44.0417000",
   "lon": "-121.3448157",
   "address": "61701 Bridge Creek Dr., Bend, OR 97702"
+ },
+ "62009 dantili rd - 1 bend or 97701": {
+  "lat": "44.0516489",
+  "lon": "-121.2549013",
+  "address": "62009 Dantili Rd. - #1, Bend, OR 97701"
  },
  "62593 hawkview road bend or 97701": {
   "lat": "44.07321717839",

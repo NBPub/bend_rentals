@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-03. 132 listings from 16 companies. Every source answered.
+Latest run: 2026-12-04. 132 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,43 @@ Latest run: 2026-12-03. 132 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-25 to 2026-12-03. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-26 to 2026-12-04. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-04
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 1 | 0 |
+| High Country | 1 | 0 |
+| Hummingbird | 0 | 1 |
+| Mountain View | 3 | 2 |
+| Plus | 1 | 1 |
+| Ridgeline | 0 | 1 |
+| Superior | 0 | 1 |
+| Utopia | 0 | 1 |
+| Velocity | 1 | 0 |
+
+<details>
+<summary>14 listings</summary>
+
+- added: [19954 Porcupine Dr., Bend, OR 97702](https://velocitypm.appfolio.com/listings/detail/bc6f62dd-5e3a-44fa-b909-dee5c5625a79) ($3795, 4 BR, 2.5 BA, Velocity)
+- added: [20593 SE Slate Ave., Bend, OR 97702](https://bend.appfolio.com/listings/detail/6a41f834-6e22-4b92-adef-65f2da742af8) ($2695, 3 BR, 2.5 BA, Bend PM)
+- added: [2555 NE Purcell Blvd., Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/0b7e70e1-432e-47ac-b3c1-5ac7e766622c) ($2495, 3 BR, 2.5 BA, Mountain View)
+- added: [330 SE 15th St. #9, Bend, OR 97702](https://pluspmllc.appfolio.com/listings/detail/b5ce4663-16c1-494f-8bb0-2866947bde7d) ($1295, 1 BR, 1 BA, Plus)
+- added: [61304 SE Wizard Ln #9, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/f053d0ac-062a-4f36-a350-ba025cda9ab5) ($1895, 1 BR, 1 BA, Mountain View)
+- added: [62009 Dantili Rd. - #1, Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/3d67003d-91d9-495a-88d9-7c6b68945e93) ($2500, 1 BR, 2 BA, High Country)
+- added: [65145 76th Street, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41888f22-de9b-4850-b32c-52ac85836111) ($4250, 4 BR, 3.5 BA, Mountain View)
+- removed: [1133 NW Wall Street - 230, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41abea8e-9f15-4eb4-8531-df9fce89ca51) ($2250, 1 BR, 1 BA, Mountain View)
+- removed: [1401 NE 10th St, Unit 2 ADU, Bend, OR 97701](https://ridgelinepropertymgmt.rentvine.com/public/listings/70) ($1750, 1 BR, 1 BA, Ridgeline)
+- removed: [1743 SW Forest Ridge Ave. - 3, 1-5, Bend, OR 97702](https://asuperior.appfolio.com/listings/detail/919225c7-ed9f-48a5-9b2c-eda284554fc0) ($1495, 1 BR, 1 BA, Superior)
+- removed: [510 Northwest Delaware Avenue, Bend, OR 97703](https://hummingbirdpropertymanagement.managebuilding.com/Resident/public/rentals/90045) ($3450, 4 BR, 2 BA, Hummingbird)
+- removed: [60785 Willow Creek Loop , Bend, OR 97702](https://utopiamanagement.appfolio.com/listings/detail/9e04f5ae-342a-44f2-97d3-099171e64e25) ($2500, 2 BR, 2 BA, Utopia)
+- removed: [61158 SW Teton Lane, Bend, OR 97702](https://pluspmllc.appfolio.com/listings/detail/be4cb419-d670-4573-b095-791e4673b38b) ($2850, 3 BR, 2.5 BA, Plus)
+- removed: [638 NE Vail Lane, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/f37cc795-18b2-46d5-853d-5dad89072463) ($2195, 3 BR, 2.5 BA, Mountain View)
+
+</details>
 
 ### 2026-12-03
 
@@ -115,21 +149,18 @@ No listings added or removed since 2026-11-28.
 
 No listings added or removed since 2026-11-26.
 
-### 2026-11-26
-
-No listings added or removed since 2026-11-25.
-
 ## Geocoding
 
-3 listing(s) have no coordinates and are listed below the map rather than placed on it.
+4 listing(s) have no coordinates and are listed below the map rather than placed on it.
 
 | Company | Address | Map |
 |---|---|---|
+| Mountain View | 61304 SE Wizard Ln #9, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61304+SE+Wizard+Ln+%239%2C+Bend%2C+OR+97702) |
 | Mt. Bachelor | 63273 SKI LANE , Unit 1, Bend, OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=63273+SKI+LANE+%2C+Unit+1%2C+Bend%2C+OR+97703) |
 | Superior | 61525 Jennifer Ln. - #3, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61525+Jennifer+Ln.+-+%233%2C+Bend%2C+OR+97702) |
 | Trailhead | 1643 NW Knoll, Bend OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=1643+NW+Knoll%2C+Bend+OR+97703) |
 
-12 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
+13 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
 
 ## Stale listings
 
