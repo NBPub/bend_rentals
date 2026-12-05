@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-04. 132 listings from 16 companies. Every source answered.
+Latest run: 2026-12-05. 135 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,29 @@ Latest run: 2026-12-04. 132 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-26 to 2026-12-04. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-27 to 2026-12-05. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-05
+
+| Company | Added | Removed |
+|---|---:|---:|
+| High Country | 1 | 0 |
+| Hummingbird | 1 | 0 |
+| Mountain View | 1 | 0 |
+| Superior | 1 | 1 |
+
+<details>
+<summary>5 listings</summary>
+
+- added: [1869-2 NE Wichita Way, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/dd9c23ed-7ff3-4ec3-b121-1e415db18c52) ($1695, 2 BR, 1 BA, Mountain View)
+- added: [21271 Thornhill Lane, Bend, OR 97701](https://asuperior.appfolio.com/listings/detail/f2bb43fe-8bb5-45f8-9ad5-1bb8a7f93b81) ($2695, 3 BR, 2.5 BA, Superior)
+- added: [510 Northwest Delaware Avenue, Bend, OR 97703](https://hummingbirdpropertymanagement.managebuilding.com/Resident/public/rentals/90045) ($3350, 4 BR, 2 BA, Hummingbird)
+- added: [61256 Desert Oasis Ct., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/4e55052b-3e8c-450e-a4d3-7cbbe5b4fdc3) ($3600, 3 BR, 2.5 BA, High Country)
+- removed: [1823 Wichita Way, Bend, OR 97701](https://asuperior.appfolio.com/listings/detail/735ea18b-d98a-4b34-b6e6-772e7582cf0f) ($1795, 2 BR, 1 BA, Superior)
+
+</details>
 
 ### 2026-12-04
 
@@ -144,10 +164,6 @@ No listings added or removed since 2026-11-28.
 - added: [1550 NW Milwaukee Ave. C-10, Bend, OR 97703](https://lifestylesrealty.appfolio.com/listings/detail/1c7c0fbb-1afe-4f3c-b957-ac6c6d68bf28) ($1645, 2 BR, 1 BA, Lifestyles)
 
 </details>
-
-### 2026-11-27
-
-No listings added or removed since 2026-11-26.
 
 ## Geocoding
 

@@ -425,6 +425,11 @@
   "lon": "-121.3404109",
   "address": "1863 NW Newport Hills Dr., Bend, OR 97703"
  },
+ "1869-2 ne wichita way bend or 97701": {
+  "lat": "44.0680407",
+  "lon": "-121.2631393",
+  "address": "1869-2 NE Wichita Way, Bend, OR 97701"
+ },
  "1870 northeast monroe avenue bend or 97701": {
   "lat": "44.082011507958",
   "lon": "-121.277318997806",
@@ -890,6 +895,11 @@
   "lat": "44.0879162",
   "lon": "-121.2613865",
   "address": "21246 Thornhill Lane, Bend, OR 97701"
+ },
+ "21271 thornhill lane bend or 97701": {
+  "lat": "44.0877515",
+  "lon": "-121.2609794",
+  "address": "21271 Thornhill Lane, Bend, OR 97701"
  },
  "21375 ne kristin court bend or 97701": {
   "lat": "44.078692054753",
