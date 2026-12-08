@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-06. 135 listings from 16 companies. Every source answered.
+Latest run: 2026-12-07. 136 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,31 @@ Latest run: 2026-12-06. 135 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-28 to 2026-12-06. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-29 to 2026-12-07. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-07
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 0 | 1 |
+| Mountain View | 2 | 1 |
+| Mt. Bachelor | 1 | 1 |
+| PMI | 1 | 0 |
+
+<details>
+<summary>7 listings</summary>
+
+- added: [1372 Whisper Ridge Dr , Unit 3, Bend, OR 97701](https://mtbachpm.appfolio.com/listings/detail/d12bdf4e-9245-4e15-ba88-5e11b975ba9d) ($1845, 2 BR, 1.5 BA, Mt. Bachelor)
+- added: [21189 Ritz Place, Bend, OR 97702](https://pmicentraloregon.rentvine.com/public/listings/241) ($3600, 4 BR, 3 BA, PMI)
+- added: [2320 NE Holliday Ave .#1, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/256b3463-ae6e-496b-a23c-f5e10952b159) ($1895, 2 BR, 2.5 BA, Mountain View)
+- added: [2332 NE Ocker Drive - 4, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/cb1b47b0-7fbe-4e02-af15-106f1c7e4229) ($1695, 2 BR, 2.5 BA, Mountain View)
+- removed: [1400 Whisper Ridge Dr , Unit 2, Bend, OR 97701](https://mtbachpm.appfolio.com/listings/detail/664e860b-e950-4369-8add-51e444027ed8) ($1845, 2 BR, 1.5 BA, Mt. Bachelor)
+- removed: [1506 NE Covington Lane , Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/57c3131c-6fbd-457e-9a5c-ced3616213dd) ($2195, 2 BR, 2 BA, Mountain View)
+- removed: [20773 Liberty Lane, Bend, OR 97701](https://bend.appfolio.com/listings/detail/2d30fcce-a1b2-4978-ad3d-4769667bd5e9) ($2295, 3 BR, 2.5 BA, Bend PM)
+
+</details>
 
 ### 2026-12-06
 
@@ -151,10 +173,6 @@ No listings added or removed since 2026-12-05.
 - removed: [61608 SE Quill Place, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/04404e6e-0d98-424c-89b2-6422e54dfd2a) ($2395, 3 BR, 2.5 BA, High Desert)
 
 </details>
-
-### 2026-11-29
-
-No listings added or removed since 2026-11-28.
 
 ## Geocoding
 

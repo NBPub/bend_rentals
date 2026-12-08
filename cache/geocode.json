@@ -159,6 +159,11 @@
   "lon": "-121.2746230",
   "address": "1334 NE Purcell - #8, Bend, OR 97701"
  },
+ "1372 whisper ridge dr unit 3 bend or 97701": {
+  "lat": "44.0639633",
+  "lon": "-121.2735547",
+  "address": "1372 Whisper Ridge Dr , Unit 3, Bend, OR 97701"
+ },
  "1398 ne elk ct 1 bend or 97701": {
   "lat": "44.0649220",
   "lon": "-121.2772510",
@@ -941,10 +946,20 @@
   "lon": "-121.2615628",
   "address": "2318 NE Atherton Ct., Bend, OR 97701"
  },
+ "2320 ne holliday ave 1 bend or 97701": {
+  "lat": "44.0738910",
+  "lon": "-121.2712730",
+  "address": "2320 NE Holliday Ave .#1, Bend, OR 97701"
+ },
  "2320 ne holliday ave 3 bend or 97701": {
   "lat": "44.0738910",
   "lon": "-121.2712730",
   "address": "2320 NE Holliday Ave. #3, Bend, OR 97701"
+ },
+ "2332 ne ocker drive - 4 bend or 97701": {
+  "lat": "44.0732857",
+  "lon": "-121.2725611",
+  "address": "2332 NE Ocker Drive - 4, Bend, OR 97701"
  },
  "2342 nw 6th st bend or 97703": {
   "lat": "44.0702178",
