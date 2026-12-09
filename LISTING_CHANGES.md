@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-07. 136 listings from 16 companies. Every source answered.
+Latest run: 2026-12-08. 135 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,28 @@ Latest run: 2026-12-07. 136 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-29 to 2026-12-07. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-11-30 to 2026-12-08. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-08
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 0 | 2 |
+| Mountain View | 1 | 0 |
+| Plus | 1 | 1 |
+
+<details>
+<summary>5 listings</summary>
+
+- added: [1443 NW Juniper Ave #1, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/867e9f4d-b7fe-4268-8758-ee2e2c1a556d) ($1430, 1 BR, 1 BA, Plus)
+- added: [62 NE Cessna Dr #1, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/74e39958-51de-4f2e-b9fe-5f3a8f2dc0cd) ($2575, 3 BR, 2 BA, Mountain View)
+- removed: [21028 Damascus Lane, #2, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/cd202929-416d-4573-b62a-681784af74eb) ($1995, 3 BR, 2.5 BA, Plus)
+- removed: [2705 NE Flower Ct., Bend, OR 97701](https://bend.appfolio.com/listings/detail/b79144dd-cb36-44ba-9a89-96579dcb75f9) ($2095, 3 BR, 2 BA, Bend PM)
+- removed: [674 SE Centennial St., Bend, OR 97702](https://bend.appfolio.com/listings/detail/f340a4ef-3781-4ac8-ad0f-afbc257785fb) ($1350, 3 BR, 1 BA, Bend PM)
+
+</details>
 
 ### 2026-12-07
 
@@ -151,26 +170,6 @@ No listings added or removed since 2026-12-05.
 - removed: [413 SE Yew Ln - 3, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/c255e901-7eb9-4289-a3bc-87cf9c895ea3) ($1950, 2 BR, 1 BA, Mountain View)
 - removed: [60023 Ridgeview Dr, East , Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-jgzrz-w6gr3-6gaex) ($4000, 4 BR, 3 BA, Trailhead)
 - removed: [63323 Wrangler Place, Bend OR 97703](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-zales-gzrpb) ($5500, 4 BR, ? BA, Trailhead)
-
-</details>
-
-### 2026-11-30
-
-| Company | Added | Removed |
-|---|---:|---:|
-| High Desert | 1 | 1 |
-| Mountain View | 0 | 1 |
-| Plus | 1 | 0 |
-| Utopia | 0 | 1 |
-
-<details>
-<summary>5 listings</summary>
-
-- added: [1034 NE Rambling #1, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/aea833bc-5b17-492d-99b6-40f3f1affc2e) ($1750, 2 BR, 1.5 BA, Plus)
-- added: [1813 SE Arborwood Ave, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/6b90193a-0b59-4216-b891-f7af612c749b) ($2695, 3 BR, 2.5 BA, High Desert)
-- removed: [1031 SE 4th St. #22, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/b06e4cbb-4cd6-460c-a787-d5ed5fd67582) ($1295, 2 BR, 1 BA, Mountain View)
-- removed: [2950 NE Nikki Court, Unit D, Bend, OR 97701](https://utopiamanagement.appfolio.com/listings/detail/2c104d57-5a1d-4dc3-9eef-a668aa79b8c3) ($1995, 3 BR, 2.5 BA, Utopia)
-- removed: [61608 SE Quill Place, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/04404e6e-0d98-424c-89b2-6422e54dfd2a) ($2395, 3 BR, 2.5 BA, High Desert)
 
 </details>
 
