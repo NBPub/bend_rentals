@@ -154,6 +154,11 @@
   "lon": "-121.335280594269",
   "address": "1302 NW Knoxville Blvd, Bend OR 97703 (Units #107 and #306)"
  },
+ "1332 ne tucson ave bend or 97701": {
+  "lat": "44.063751051453",
+  "lon": "-121.259169195388",
+  "address": "1332 NE Tucson Ave, Bend, OR 97701"
+ },
  "1334 ne purcell - 8 bend or 97701": {
   "lat": "44.0637370",
   "lon": "-121.2746230",
@@ -218,6 +223,11 @@
   "lat": "44.0628649",
   "lon": "-121.3234734",
   "address": "1455 NW 8th St. - #3, Bend, OR 97703"
+ },
+ "1459 nw albany - 33 bend or 97703": {
+  "lat": "44.0518000",
+  "lon": "-121.3328419",
+  "address": "1459 NW Albany - 33, Bend, OR 97703"
  },
  "1459 nw albany - 34 bend or 97703": {
   "lat": "44.0518020",
@@ -776,6 +786,11 @@
   "lon": "-121.2904717",
   "address": "20655 Cooley Rd, Bend, OR 97701"
  },
+ "20655 cooley rd unit b bend or 97701": {
+  "lat": "44.1092283",
+  "lon": "-121.2904717",
+  "address": "20655 Cooley Rd Unit B, Bend, OR 97701"
+ },
  "20661 tango creek ave bend or 97701": {
   "lat": "44.101715936422",
   "lon": "-121.290074602142",
@@ -1186,6 +1201,11 @@
   "lon": "-121.3234752",
   "address": "379 NW Riverside Blvd, Bend, OR 97703"
  },
+ "38 sw 15th st - 08 bend or 97702": {
+  "lat": "44.0511023",
+  "lon": "-121.3334878",
+  "address": "38 SW 15th St. - 08, Bend, OR 97702"
+ },
  "3807 eagle road bend or 97701": {
   "lat": "44.0904801",
   "lon": "-121.2524051",
@@ -1504,6 +1524,11 @@
   "lat": "44.0354184",
   "lon": "-121.3031614",
   "address": "61550 Brosterhous Rd. - 07, Bend, OR 97702"
+ },
+ "61550 brosterhous rd - 08 bend or 97702": {
+  "lat": "44.0354163",
+  "lon": "-121.3031603",
+  "address": "61550 Brosterhous Rd. - 08, Bend, OR 97702"
  },
  "61550 brosterhous rd - 38 bend or 97702": {
   "lat": "44.0354184",

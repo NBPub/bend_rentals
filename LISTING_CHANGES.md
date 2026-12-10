@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-08. 135 listings from 16 companies. Every source answered.
+Latest run: 2026-12-09. 133 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,38 @@ Latest run: 2026-12-08. 135 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-11-30 to 2026-12-08. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-02 to 2026-12-09. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-09
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 3 | 1 |
+| Elevation | 0 | 2 |
+| High Country | 0 | 1 |
+| Plus | 2 | 0 |
+| Superior | 0 | 2 |
+| Velocity | 0 | 1 |
+
+<details>
+<summary>12 listings</summary>
+
+- added: [1332 NE Tucson Ave, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/9c102ed5-f0cf-47b5-9cb4-15b04f7579ee) ($1795, 2 BR, 1.5 BA, Plus)
+- added: [1459 NW Albany - 33, Bend, OR 97703](https://bend.appfolio.com/listings/detail/7485f557-3b05-44b7-aaef-07213472840c) ($1595, 3 BR, 1 BA, Bend PM)
+- added: [20655 Cooley Rd Unit B, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/9325f19a-562f-479d-a409-3a551077bbd7) ($1100, 0 BR, 1 BA, Plus)
+- added: [38 SW 15th St. - 08, Bend, OR 97702](https://bend.appfolio.com/listings/detail/3e67cb45-7173-417a-80a0-2e4be01e5e4f) ($1395, 2 BR, 1 BA, Bend PM)
+- added: [61550 Brosterhous Rd. - 08, Bend, OR 97702](https://bend.appfolio.com/listings/detail/199b9ae7-376f-484b-8e92-194ccceff2d5) ($1350, 2 BR, 1 BA, Bend PM)
+- removed: [2111 NW Awbrey Rd - 1 , Bend, OR 97703](https://bend.appfolio.com/listings/detail/58ffbb1a-b7bd-4302-b245-24b5ee6aa2d1) ($2600, 2 BR, 1.5 BA, Bend PM)
+- removed: [21241 SE Golden Market Lane, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/29ba44c5-68c5-4371-9953-bc36fac76ab9) ($2900, 3 BR, 2.5 BA, Elevation)
+- removed: [245 SW James Drive, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/a3ac8d05-953d-4a08-a877-056af6adf27f) ($2300, 3 BR, 2 BA, Elevation)
+- removed: [61184 Bachelor View Rd, Bend, OR 97702](https://asuperior.appfolio.com/listings/detail/7fa5637e-a477-47e3-a0e5-49d6286cf3af) ($3995, 3 BR, 2.5 BA, Superior)
+- removed: [631 SE Wilson Ave. - #2, Bend, OR 97702](https://velocitypm.appfolio.com/listings/detail/ce086903-dd4d-457e-8ad5-46dee9c1163e) ($1950, 2 BR, 2.5 BA, Velocity)
+- removed: [63266 Newhall Pl., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/1a90777f-7c63-4bc2-ac9b-f68fa1bce277) ($2795, 3 BR, 2 BA, Superior)
+- removed: [652 se Gleneden Pl., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/17f8248a-5482-452e-94a2-9a84398b9e75) ($2795, 4 BR, 2.5 BA, High Country)
+
+</details>
 
 ### 2026-12-08
 
@@ -143,33 +172,6 @@ No listings added or removed since 2026-12-05.
 - added: [723 NW Harmon Blvd, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/40807143-9011-4a5c-b4f6-1d404f1c4dcb) ($2495, 1 BR, 1.5 BA, Superior)
 - removed: [24 SW 15th St. - 23, Bend, OR 97702](https://bend.appfolio.com/listings/detail/44ee1004-90d7-4442-b771-eaef30909809) ($1095, 1 BR, 1 BA, Bend PM)
 - removed: [61256 Desert Oasis Ct., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/4e55052b-3e8c-450e-a4d3-7cbbe5b4fdc3) ($3600, 3 BR, 2.5 BA, High Country)
-
-</details>
-
-### 2026-12-02
-
-| Company | Added | Removed |
-|---|---:|---:|
-| High Country | 2 | 0 |
-| High Desert | 0 | 1 |
-| Mountain View | 2 | 1 |
-| Mt. Bachelor | 1 | 0 |
-| Plus | 0 | 1 |
-| Trailhead | 0 | 2 |
-
-<details>
-<summary>10 listings</summary>
-
-- added: [1749 NE Lotus Dr #2, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/27952459-d15c-4c29-8e25-4ec5032e720c) ($2095, 3 BR, 2.5 BA, Mountain View)
-- added: [198 SW Maricopa Dr , Unit A , Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/97014ae8-0ad6-4123-b066-04f1a0abdf98) ($2495, 4 BR, 3 BA, Mt. Bachelor)
-- added: [2320 NE Holliday Ave. #3, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/b1d435d3-71b9-4d3f-a47b-8331b954257b) ($1895, 2 BR, 2.5 BA, Mountain View)
-- added: [61256 Desert Oasis Ct., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/4e55052b-3e8c-450e-a4d3-7cbbe5b4fdc3) ($3600, 3 BR, 2.5 BA, High Country)
-- added: [61589 SE Alstrup, Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/b1071c9a-259f-4235-86f8-8e8f8a91b638) ($2595, 3 BR, 2.5 BA, High Country)
-- removed: [1039 NW Ogden Ave #1, Bend, OR 97701](https://highdesertpm.appfolio.com/listings/detail/95d5e1c4-4ac0-45f5-b7c7-5ba456161f12) ($1750, 1 BR, 1 BA, High Desert)
-- removed: [1580 NW Newport - #46, Bend, OR 97703](https://pluspmllc.appfolio.com/listings/detail/b2a5e9e4-b83b-48c9-a1c1-9c82384624cb) ($1650, 2 BR, 1 BA, Plus)
-- removed: [413 SE Yew Ln - 3, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/c255e901-7eb9-4289-a3bc-87cf9c895ea3) ($1950, 2 BR, 1 BA, Mountain View)
-- removed: [60023 Ridgeview Dr, East , Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-jgzrz-w6gr3-6gaex) ($4000, 4 BR, 3 BA, Trailhead)
-- removed: [63323 Wrangler Place, Bend OR 97703](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-zales-gzrpb) ($5500, 4 BR, ? BA, Trailhead)
 
 </details>
 
