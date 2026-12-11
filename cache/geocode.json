@@ -1,4 +1,9 @@
 {
+ "1000 ne butler market rd - 17 bend or 97701": {
+  "lat": "44.0764281",
+  "lon": "-121.2914053",
+  "address": "1000 NE Butler Market Rd - 17, Bend, OR 97701"
+ },
  "1000 ne butler market rd - 6 bend or 97701": {
   "lat": "44.0764301",
   "lon": "-121.2914063",
@@ -680,6 +685,11 @@
   "lon": "-121.3000985",
   "address": "20478 Murphy Rd., Bend, OR 97702"
  },
+ "20484 se byron avenue bend or 97702": {
+  "lat": "44.0370997",
+  "lon": "-121.2990196",
+  "address": "20484 SE Byron Avenue, Bend, OR 97702"
+ },
  "205 nw st helens place - 4 bend or 97703": {
   "lat": "44.0552948",
   "lon": "-121.3199579",
@@ -780,6 +790,11 @@
   "lat": "44.0301331",
   "lon": "-121.2962665",
   "address": "20629 SE Gemstone Ave, Bend, OR 97702"
+ },
+ "2064 nw black pines pl 1 bend or 97703": {
+  "lat": "44.065690512084",
+  "lon": "-121.343826484096",
+  "address": "2064 NW Black Pines Pl #1, Bend, OR 97703"
  },
  "20655 cooley rd bend or 97701": {
   "lat": "44.1092283",
@@ -946,10 +961,20 @@
   "lon": "-121.2382012",
   "address": "21730 NE Butler Market Rd., Bend, OR 97701"
  },
+ "2207 nw deschutes pl bend or 97703": {
+  "lat": "44.0716406",
+  "lon": "-121.3074114",
+  "address": "2207 NW Deschutes Pl., Bend, OR 97703"
+ },
  "2218 ne carrie lane bend or 97701": {
   "lat": "44.0821280",
   "lon": "-121.2711911",
   "address": "2218 NE Carrie Lane, Bend, OR 97701"
+ },
+ "2221 ne holliday avenue unit 4 bend or 97701": {
+  "lat": "44.0728095",
+  "lon": "-121.2719669",
+  "address": "2221 NE Holliday Avenue, Unit 4, Bend, OR 97701"
  },
  "224 nw jefferson place bend or 97703": {
   "lat": "44.0539996",
@@ -1346,6 +1371,11 @@
   "lon": "-121.3217290",
   "address": "60303 Addie Triplett Loop, Bend, OR 97702"
  },
+ "60475 hedgewood ln bend or 97702": {
+  "lat": "44.0062399",
+  "lon": "-121.3173143",
+  "address": "60475 Hedgewood Ln, Bend, OR 97702"
+ },
  "60615 river bend dr bend or 97702": {
   "lat": "44.001349332101",
   "lon": "-121.372090068135",
@@ -1682,6 +1712,11 @@
   "lon": "-121.308804567128",
   "address": "63339 NW Britta #2, Bend, OR 97701"
  },
+ "63422 conger ct bend or 97701": {
+  "lat": "44.102791468431",
+  "lon": "-121.288552928122",
+  "address": "63422 Conger Ct., Bend, OR 97701"
+ },
  "636 ne irving bend or 97701": {
   "lat": "44.0590263",
   "lon": "-121.2965036",
@@ -1762,6 +1797,11 @@
   "lon": "-121.3200469",
   "address": "73 NW Tumalo, Bend, OR 97703"
  },
+ "750 se douglas st 2 bend or 97702": {
+  "lat": "44.0430018",
+  "lon": "-121.2976354",
+  "address": "750 SE Douglas St. #2, Bend, OR 97702"
+ },
  "762 ne savannah dr bend or 97701": {
   "lat": "44.0585327",
   "lon": "-121.2741490",
@@ -1786,6 +1826,11 @@
   "lat": "44.0791972",
   "lon": "-121.2927479",
   "address": "796 NE Copperleaf Loop - #2, Bend, OR 97701"
+ },
+ "80 nw riverside blvd 4 bend or 97701": {
+  "lat": "44.0519949",
+  "lon": "-121.3214113",
+  "address": "80 NW Riverside Blvd #4, Bend, OR 97701"
  },
  "800 ne copperleaf loop - 1 bend or 97701": {
   "lat": "44.0791974",
