@@ -54,6 +54,11 @@
   "lon": "-121.3268495",
   "address": "1039 NW Ogden Ave #1, Bend, OR 97701"
  },
+ "104 nw delaware ave - del104 - 2 bend or 97703": {
+  "lat": "44.053212285302",
+  "lon": "-121.308876500142",
+  "address": "104 NW Delaware Ave - del104 - 2, Bend, OR 97703"
+ },
  "1095 ne hidden valley dr - b bend or 97701": {
   "lat": "44.0778969",
   "lon": "-121.2892898",
@@ -816,6 +821,11 @@
   "lon": "-121.2862979",
   "address": "20681 SE Iron Horse Ln, Bend, OR 97702"
  },
+ "20685 se iron horse ln bend or 97702": {
+  "lat": "44.0354927",
+  "lon": "-121.2862979",
+  "address": "20685 SE Iron Horse Ln, Bend, OR 97702"
+ },
  "2070 nw monterey pines dr - 2 bend or 97703": {
   "lat": "44.0644822",
   "lon": "-121.3419451",
@@ -1110,6 +1120,11 @@
   "lat": "44.077694716579",
   "lon": "-121.285581353847",
   "address": "2747 NE North Pilot Butte Drive, Bend, OR 97701"
+ },
+ "2807 ne ocker bend or 97701": {
+  "lat": "44.0773879",
+  "lon": "-121.2704801",
+  "address": "2807 NE Ocker , Bend, OR 97701"
  },
  "2836 ne sedalia lp bend or 97701": {
   "lat": "44.05737897585",
@@ -1658,6 +1673,11 @@
   "lon": "-121.2908435",
   "address": "631 SE Wilson Ave. - #2, Bend, OR 97702"
  },
+ "63113 dakota dr bend or 97701": {
+  "lat": "44.091671939157",
+  "lon": "-121.274832763671",
+  "address": "63113 Dakota Dr., Bend, OR 97701"
+ },
  "63119 o b riley rd bend or 97703": {
   "lat": "44.092008483124",
   "lon": "-121.310657569883",
@@ -1711,6 +1731,11 @@
   "lat": "44.099684924541",
   "lon": "-121.308804567128",
   "address": "63339 NW Britta #2, Bend, OR 97701"
+ },
+ "63339 nw britta 4 bend or 97701": {
+  "lat": "44.099674078054",
+  "lon": "-121.308808033503",
+  "address": "63339 NW Britta #4, Bend, OR 97701"
  },
  "63422 conger ct bend or 97701": {
   "lat": "44.102791468431",

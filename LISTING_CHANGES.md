@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-10. 137 listings from 16 companies. Every source answered.
+Latest run: 2026-12-11. 140 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,34 @@ Latest run: 2026-12-10. 137 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-03 to 2026-12-10. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-04 to 2026-12-11. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-11
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 2 | 1 |
+| High Desert | 1 | 0 |
+| Mountain View | 0 | 2 |
+| Plus | 1 | 0 |
+| Superior | 2 | 0 |
+
+<details>
+<summary>9 listings</summary>
+
+- added: [104 NW Delaware Ave - del104 - 2, Bend, OR 97703](https://bend.appfolio.com/listings/detail/841795dd-4de8-4bce-a6a9-f8fd9014c985) ($2150, 1 BR, 1 BA, Bend PM)
+- added: [20205 Star Ridge Ct, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/5929e1a5-5455-45d3-a2a5-de9add0e6c6f) ($2995, 3 BR, 2 BA, Superior)
+- added: [20685 SE Iron Horse Ln, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/03af3744-9f9f-46c0-b5bd-5dd1a50b867d) ($2295, 2 BR, 2 BA, High Desert)
+- added: [2807 NE Ocker , Bend, OR 97701](https://bend.appfolio.com/listings/detail/261432b8-4ddb-42dc-b707-a4cc36ca4172) ($2395, 3 BR, 2 BA, Bend PM)
+- added: [63113 Dakota Dr., Bend, OR 97701](https://asuperior.appfolio.com/listings/detail/4f9685ec-62c3-4162-8ed2-7425db1d1b2d) ($2895, 3 BR, 2.5 BA, Superior)
+- added: [63339 NW Britta #4, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/1546c225-e68d-4cb5-a7bb-d18cad8b8238) ($1795, 2 BR, 2.5 BA, Plus)
+- removed: [1529 NW Portland Ave - A, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/62315115-78da-48bc-a4e2-b6e3953582e4) ($1495, 2 BR, 1 BA, Mountain View)
+- removed: [20593 SE Slate Ave., Bend, OR 97702](https://bend.appfolio.com/listings/detail/6a41f834-6e22-4b92-adef-65f2da742af8) ($2695, 3 BR, 2.5 BA, Bend PM)
+- removed: [20661 Tango Creek Ave, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/de2eaa03-5502-4c0b-a7c7-1ecbe8d71644) ($2795, 4 BR, 3 BA, Mountain View)
+
+</details>
 
 ### 2026-12-10
 
@@ -143,40 +168,6 @@ No listings added or removed since 2026-12-05.
 - added: [510 Northwest Delaware Avenue, Bend, OR 97703](https://hummingbirdpropertymanagement.managebuilding.com/Resident/public/rentals/90045) ($3350, 4 BR, 2 BA, Hummingbird)
 - added: [61256 Desert Oasis Ct., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/4e55052b-3e8c-450e-a4d3-7cbbe5b4fdc3) ($3600, 3 BR, 2.5 BA, High Country)
 - removed: [1823 Wichita Way, Bend, OR 97701](https://asuperior.appfolio.com/listings/detail/735ea18b-d98a-4b34-b6e6-772e7582cf0f) ($1795, 2 BR, 1 BA, Superior)
-
-</details>
-
-### 2026-12-04
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 1 | 0 |
-| High Country | 1 | 0 |
-| Hummingbird | 0 | 1 |
-| Mountain View | 3 | 2 |
-| Plus | 1 | 1 |
-| Ridgeline | 0 | 1 |
-| Superior | 0 | 1 |
-| Utopia | 0 | 1 |
-| Velocity | 1 | 0 |
-
-<details>
-<summary>14 listings</summary>
-
-- added: [19954 Porcupine Dr., Bend, OR 97702](https://velocitypm.appfolio.com/listings/detail/bc6f62dd-5e3a-44fa-b909-dee5c5625a79) ($3795, 4 BR, 2.5 BA, Velocity)
-- added: [20593 SE Slate Ave., Bend, OR 97702](https://bend.appfolio.com/listings/detail/6a41f834-6e22-4b92-adef-65f2da742af8) ($2695, 3 BR, 2.5 BA, Bend PM)
-- added: [2555 NE Purcell Blvd., Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/0b7e70e1-432e-47ac-b3c1-5ac7e766622c) ($2495, 3 BR, 2.5 BA, Mountain View)
-- added: [330 SE 15th St. #9, Bend, OR 97702](https://pluspmllc.appfolio.com/listings/detail/b5ce4663-16c1-494f-8bb0-2866947bde7d) ($1295, 1 BR, 1 BA, Plus)
-- added: [61304 SE Wizard Ln #9, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/f053d0ac-062a-4f36-a350-ba025cda9ab5) ($1895, 1 BR, 1 BA, Mountain View)
-- added: [62009 Dantili Rd. - #1, Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/3d67003d-91d9-495a-88d9-7c6b68945e93) ($2500, 1 BR, 2 BA, High Country)
-- added: [65145 76th Street, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41888f22-de9b-4850-b32c-52ac85836111) ($4250, 4 BR, 3.5 BA, Mountain View)
-- removed: [1133 NW Wall Street - 230, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41abea8e-9f15-4eb4-8531-df9fce89ca51) ($2250, 1 BR, 1 BA, Mountain View)
-- removed: [1401 NE 10th St, Unit 2 ADU, Bend, OR 97701](https://ridgelinepropertymgmt.rentvine.com/public/listings/70) ($1750, 1 BR, 1 BA, Ridgeline)
-- removed: [1743 SW Forest Ridge Ave. - 3, 1-5, Bend, OR 97702](https://asuperior.appfolio.com/listings/detail/919225c7-ed9f-48a5-9b2c-eda284554fc0) ($1495, 1 BR, 1 BA, Superior)
-- removed: [510 Northwest Delaware Avenue, Bend, OR 97703](https://hummingbirdpropertymanagement.managebuilding.com/Resident/public/rentals/90045) ($3450, 4 BR, 2 BA, Hummingbird)
-- removed: [60785 Willow Creek Loop , Bend, OR 97702](https://utopiamanagement.appfolio.com/listings/detail/9e04f5ae-342a-44f2-97d3-099171e64e25) ($2500, 2 BR, 2 BA, Utopia)
-- removed: [61158 SW Teton Lane, Bend, OR 97702](https://pluspmllc.appfolio.com/listings/detail/be4cb419-d670-4573-b095-791e4673b38b) ($2850, 3 BR, 2.5 BA, Plus)
-- removed: [638 NE Vail Lane, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/f37cc795-18b2-46d5-853d-5dad89072463) ($2195, 3 BR, 2.5 BA, Mountain View)
 
 </details>
 
