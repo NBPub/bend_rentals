@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-12. 141 listings from 16 companies. Every source answered.
+Latest run: 2026-12-13. 140 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,22 @@ Latest run: 2026-12-12. 141 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-05 to 2026-12-12. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-06 to 2026-12-13. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-13
+
+| Company | Added | Removed |
+|---|---:|---:|
+| High Country | 0 | 1 |
+
+<details>
+<summary>1 listing</summary>
+
+- removed: [847 NE Locksley Drive, Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/1060e29a-da30-4043-b5ba-7bb3ce0c6e62) ($2575, 4 BR, 2.5 BA, High Country)
+
+</details>
 
 ### 2026-12-12
 
@@ -159,10 +172,6 @@ A removed listing's link will usually no longer resolve: the company takes the p
 - removed: [20773 Liberty Lane, Bend, OR 97701](https://bend.appfolio.com/listings/detail/2d30fcce-a1b2-4978-ad3d-4769667bd5e9) ($2295, 3 BR, 2.5 BA, Bend PM)
 
 </details>
-
-### 2026-12-06
-
-No listings added or removed since 2026-12-05.
 
 ## Geocoding
 
