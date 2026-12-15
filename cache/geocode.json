@@ -901,6 +901,11 @@
   "lon": "-121.3092960",
   "address": "2112 NW Harriman, Bend, OR 97703"
  },
+ "21161 se golden market ln - 2 bend or 97702": {
+  "lat": "44.037478437709",
+  "lon": "-121.262941465261",
+  "address": "21161 SE Golden Market Ln. - 2, Bend, OR 97702"
+ },
  "21169 se golden market ln - 1 bend or 97702": {
   "lat": "44.037441937885",
   "lon": "-121.262851412482",
@@ -1235,6 +1240,11 @@
   "lat": "44.0880301",
   "lon": "-121.3498061",
   "address": "3534 Northwest Braid Drive, Bend, OR 97703"
+ },
+ "362 nw riverside bend or 97703": {
+  "lat": "44.0552120",
+  "lon": "-121.3232430",
+  "address": "362 NW Riverside, Bend OR 97703"
  },
  "379 nw riverside blvd bend or 97703": {
   "lat": "44.0552565",

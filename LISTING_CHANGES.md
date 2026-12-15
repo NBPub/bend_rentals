@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-13. 140 listings from 16 companies. Every source answered.
+Latest run: 2026-12-15. 138 listings from 16 companies. 1 source did not answer and its listings are the ones published previously: Preferred Residential (2 days behind).
 
 **Contents**
 
@@ -15,9 +15,28 @@ Latest run: 2026-12-13. 140 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-06 to 2026-12-13. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-07 to 2026-12-15. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-15
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 0 | 1 |
+| Mountain View | 1 | 0 |
+| Mt. Bachelor | 0 | 1 |
+| Trailhead | 0 | 1 |
+
+<details>
+<summary>4 listings</summary>
+
+- added: [21161 SE Golden Market Ln. - 2, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/6d778ddd-b40e-4688-bb83-ea59dc6a62cf) ($2595, 3 BR, 2.5 BA, Mountain View)
+- removed: [1469 NW Kingston , Bend, OR 97703](https://bend.appfolio.com/listings/detail/370c18df-b926-4f17-91b0-66b01aa2eedf) ($2095, 3 BR, 2 BA, Bend PM)
+- removed: [20082 SW Porter Place, Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-jgzrz) ($1995, 3 BR, ? BA, Trailhead)
+- removed: [61540 Lucia St , Unit 1, Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/f6fd7d7e-f455-41e9-8580-962f06bbd930) ($2195, 2 BR, 2.5 BA, Mt. Bachelor)
+
+</details>
 
 ### 2026-12-13
 
@@ -148,28 +167,6 @@ A removed listing's link will usually no longer resolve: the company takes the p
 - removed: [21028 Damascus Lane, #2, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/cd202929-416d-4573-b62a-681784af74eb) ($1995, 3 BR, 2.5 BA, Plus)
 - removed: [2705 NE Flower Ct., Bend, OR 97701](https://bend.appfolio.com/listings/detail/b79144dd-cb36-44ba-9a89-96579dcb75f9) ($2095, 3 BR, 2 BA, Bend PM)
 - removed: [674 SE Centennial St., Bend, OR 97702](https://bend.appfolio.com/listings/detail/f340a4ef-3781-4ac8-ad0f-afbc257785fb) ($1350, 3 BR, 1 BA, Bend PM)
-
-</details>
-
-### 2026-12-07
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 0 | 1 |
-| Mountain View | 2 | 1 |
-| Mt. Bachelor | 1 | 1 |
-| PMI | 1 | 0 |
-
-<details>
-<summary>7 listings</summary>
-
-- added: [1372 Whisper Ridge Dr , Unit 3, Bend, OR 97701](https://mtbachpm.appfolio.com/listings/detail/d12bdf4e-9245-4e15-ba88-5e11b975ba9d) ($1845, 2 BR, 1.5 BA, Mt. Bachelor)
-- added: [21189 Ritz Place, Bend, OR 97702](https://pmicentraloregon.rentvine.com/public/listings/241) ($3600, 4 BR, 3 BA, PMI)
-- added: [2320 NE Holliday Ave .#1, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/256b3463-ae6e-496b-a23c-f5e10952b159) ($1895, 2 BR, 2.5 BA, Mountain View)
-- added: [2332 NE Ocker Drive - 4, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/cb1b47b0-7fbe-4e02-af15-106f1c7e4229) ($1695, 2 BR, 2.5 BA, Mountain View)
-- removed: [1400 Whisper Ridge Dr , Unit 2, Bend, OR 97701](https://mtbachpm.appfolio.com/listings/detail/664e860b-e950-4369-8add-51e444027ed8) ($1845, 2 BR, 1.5 BA, Mt. Bachelor)
-- removed: [1506 NE Covington Lane , Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/57c3131c-6fbd-457e-9a5c-ced3616213dd) ($2195, 2 BR, 2 BA, Mountain View)
-- removed: [20773 Liberty Lane, Bend, OR 97701](https://bend.appfolio.com/listings/detail/2d30fcce-a1b2-4978-ad3d-4769667bd5e9) ($2295, 3 BR, 2.5 BA, Bend PM)
 
 </details>
 
