@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-15. 138 listings from 16 companies. 1 source did not answer and its listings are the ones published previously: Preferred Residential (2 days behind).
+Latest run: 2026-12-15. 142 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -23,18 +23,28 @@ A removed listing's link will usually no longer resolve: the company takes the p
 
 | Company | Added | Removed |
 |---|---:|---:|
-| Bend PM | 0 | 1 |
-| Mountain View | 1 | 0 |
-| Mt. Bachelor | 0 | 1 |
+| Bend PM | 2 | 1 |
+| Elevation | 1 | 0 |
+| Mountain View | 3 | 0 |
+| Mt. Bachelor | 1 | 2 |
+| Superior | 0 | 1 |
 | Trailhead | 0 | 1 |
 
 <details>
-<summary>4 listings</summary>
+<summary>12 listings</summary>
 
+- added: [1133 NW Wall Street - 260, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/083654c7-794d-4690-afff-bb05fd4c7d2f) ($2250, 1 BR, 1 BA, Mountain View)
+- added: [1579 NW Albany Ave - B, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/e2fe929a-fbfe-4c55-b904-23670df2710f) ($1695, 1 BR, 1 BA, Mountain View)
 - added: [21161 SE Golden Market Ln. - 2, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/6d778ddd-b40e-4688-bb83-ea59dc6a62cf) ($2595, 3 BR, 2.5 BA, Mountain View)
+- added: [24 SW 15th St. - 32, Bend, OR 97702](https://bend.appfolio.com/listings/detail/3bb432fa-71fd-4297-a338-c3f799b621ff) ($1095, 0 BR, 1 BA, Bend PM)
+- added: [60214 Cinder Butte Rd., Bend, OR 97702](https://bend.appfolio.com/listings/detail/f68bba43-fdc7-4c23-a426-5a27a66140a6) ($1995, 2 BR, 2 BA, Bend PM)
+- added: [61089 Larkspur Loop, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/ce3b5f48-93a9-4a5e-9394-264ccb8630fc) ($2700, 3 BR, 2 BA, Elevation)
+- added: [63290 NW Ski Ln, Unit 1, Bend, OR 97703](https://mtbachpm.appfolio.com/listings/detail/717a53db-8bc1-4679-922e-61541aeb0989) ($2500, 2 BR, 2.5 BA, Mt. Bachelor)
 - removed: [1469 NW Kingston , Bend, OR 97703](https://bend.appfolio.com/listings/detail/370c18df-b926-4f17-91b0-66b01aa2eedf) ($2095, 3 BR, 2 BA, Bend PM)
 - removed: [20082 SW Porter Place, Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-jgzrz) ($1995, 3 BR, ? BA, Trailhead)
+- removed: [20289 NW Hardy Rd # 1, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/8b23bd5a-23e5-48f4-ab95-59d4f6eaa6d0) ($1995, 2 BR, 2 BA, Superior)
 - removed: [61540 Lucia St , Unit 1, Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/f6fd7d7e-f455-41e9-8580-962f06bbd930) ($2195, 2 BR, 2.5 BA, Mt. Bachelor)
+- removed: [63273 SKI LANE , Unit 1, Bend, OR 97703](https://mtbachpm.appfolio.com/listings/detail/6f38af63-62de-4fbb-94b6-bedb74330e45) ($2325, 2 BR, 2.5 BA, Mt. Bachelor)
 
 </details>
 
@@ -177,11 +187,11 @@ A removed listing's link will usually no longer resolve: the company takes the p
 | Company | Address | Map |
 |---|---|---|
 | Mountain View | 61304 SE Wizard Ln #9, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61304+SE+Wizard+Ln+%239%2C+Bend%2C+OR+97702) |
-| Mt. Bachelor | 63273 SKI LANE , Unit 1, Bend, OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=63273+SKI+LANE+%2C+Unit+1%2C+Bend%2C+OR+97703) |
+| Mt. Bachelor | 63290 NW Ski Ln, Unit 1, Bend, OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=63290+NW+Ski+Ln%2C+Unit+1%2C+Bend%2C+OR+97703) |
 | Superior | 61525 Jennifer Ln. - #3, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61525+Jennifer+Ln.+-+%233%2C+Bend%2C+OR+97702) |
 | Trailhead | 1643 NW Knoll, Bend OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=1643+NW+Knoll%2C+Bend+OR+97703) |
 
-13 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
+14 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
 
 ## Stale listings
 

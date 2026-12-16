@@ -104,6 +104,11 @@
   "lon": "-121.3127099",
   "address": "1133 NW Wall Street - 230, Bend, OR 97703"
  },
+ "1133 nw wall street - 260 bend or 97703": {
+  "lat": "44.0608907",
+  "lon": "-121.3127099",
+  "address": "1133 NW Wall Street - 260, Bend, OR 97703"
+ },
  "1145 nw knoxville - 1145 bend or 97703": {
   "lat": "44.0604614",
   "lon": "-121.3374065",
@@ -303,6 +308,11 @@
   "lat": "44.0807148",
   "lon": "-121.2841427",
   "address": "1567 NE Rumgay Lane #1 , Bend, OR 97701"
+ },
+ "1579 nw albany ave - b bend or 97703": {
+  "lat": "44.0517920",
+  "lon": "-121.3347129",
+  "address": "1579 NW Albany Ave - B, Bend, OR 97703"
  },
  "1580 nw newport - 46 bend or 97703": {
   "lat": "44.0623654",
@@ -1061,6 +1071,11 @@
   "lon": "-121.3334857",
   "address": "24 SW 15th St. - 23, Bend, OR 97702"
  },
+ "24 sw 15th st - 32 bend or 97702": {
+  "lat": "44.0511570",
+  "lon": "-121.3334857",
+  "address": "24 SW 15th St. - 32, Bend, OR 97702"
+ },
  "245 sw james drive bend or 97702": {
   "lat": "44.0396613",
   "lon": "-121.3112170",
@@ -1391,6 +1406,11 @@
   "lon": "-121.343975771752",
   "address": "60149 Cheyenne Road, Bend, OR 97702"
  },
+ "60214 cinder butte rd bend or 97702": {
+  "lat": "43.986481694923",
+  "lon": "-121.348874519779",
+  "address": "60214 Cinder Butte Rd., Bend, OR 97702"
+ },
  "60303 addie triplett loop bend or 97702": {
   "lat": "44.0074638",
   "lon": "-121.3217290",
@@ -1467,6 +1487,11 @@
   "lon": "?",
   "address": "61077 NE Unity Place, Bend, OR 97701",
   "failed_at": "2026-10-21"
+ },
+ "61089 larkspur loop bend or 97702": {
+  "lat": "44.019396098972",
+  "lon": "-121.293087136473",
+  "address": "61089 Larkspur Loop, Bend, OR 97702"
  },
  "61093 larkspur loop bend or 97702": {
   "lat": "44.0193796",
@@ -1726,6 +1751,12 @@
   "lon": "?",
   "address": "63273 SKI LANE , Unit 1, Bend, OR 97703",
   "failed_at": "2026-11-17"
+ },
+ "63290 nw ski ln unit 1 bend or 97703": {
+  "lat": "?",
+  "lon": "?",
+  "address": "63290 NW Ski Ln, Unit 1, Bend, OR 97703",
+  "failed_at": "2026-12-15"
  },
  "63323 wrangler place bend or 97703": {
   "lat": "44.0985940",
