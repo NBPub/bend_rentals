@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-15. 142 listings from 16 companies. Every source answered.
+Latest run: 2026-12-16. 141 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,26 @@ Latest run: 2026-12-15. 142 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-07 to 2026-12-15. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-08 to 2026-12-16. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-16
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Elevation | 0 | 1 |
+| Mountain View | 0 | 1 |
+| Plus | 1 | 0 |
+
+<details>
+<summary>3 listings</summary>
+
+- added: [1615 NW Portland - #3, Bend, OR 97703](https://pluspmllc.appfolio.com/listings/detail/a298cf4a-9f4d-4a43-bdbd-e1ffc17b77ed) ($1395, 0 BR, 1 BA, Plus)
+- removed: [143 NW Revere Ave, #2, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/7cd01d10-a6af-4115-82bc-089b051c8c42) ($1595, 1 BR, 1 BA, Mountain View)
+- removed: [61089 Larkspur Loop, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/ce3b5f48-93a9-4a5e-9394-264ccb8630fc) ($2700, 3 BR, 2 BA, Elevation)
+
+</details>
 
 ### 2026-12-15
 
@@ -158,25 +175,6 @@ A removed listing's link will usually no longer resolve: the company takes the p
 - removed: [631 SE Wilson Ave. - #2, Bend, OR 97702](https://velocitypm.appfolio.com/listings/detail/ce086903-dd4d-457e-8ad5-46dee9c1163e) ($1950, 2 BR, 2.5 BA, Velocity)
 - removed: [63266 Newhall Pl., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/1a90777f-7c63-4bc2-ac9b-f68fa1bce277) ($2795, 3 BR, 2 BA, Superior)
 - removed: [652 se Gleneden Pl., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/17f8248a-5482-452e-94a2-9a84398b9e75) ($2795, 4 BR, 2.5 BA, High Country)
-
-</details>
-
-### 2026-12-08
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 0 | 2 |
-| Mountain View | 1 | 0 |
-| Plus | 1 | 1 |
-
-<details>
-<summary>5 listings</summary>
-
-- added: [1443 NW Juniper Ave #1, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/867e9f4d-b7fe-4268-8758-ee2e2c1a556d) ($1430, 1 BR, 1 BA, Plus)
-- added: [62 NE Cessna Dr #1, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/74e39958-51de-4f2e-b9fe-5f3a8f2dc0cd) ($2575, 3 BR, 2 BA, Mountain View)
-- removed: [21028 Damascus Lane, #2, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/cd202929-416d-4573-b62a-681784af74eb) ($1995, 3 BR, 2.5 BA, Plus)
-- removed: [2705 NE Flower Ct., Bend, OR 97701](https://bend.appfolio.com/listings/detail/b79144dd-cb36-44ba-9a89-96579dcb75f9) ($2095, 3 BR, 2 BA, Bend PM)
-- removed: [674 SE Centennial St., Bend, OR 97702](https://bend.appfolio.com/listings/detail/f340a4ef-3781-4ac8-ad0f-afbc257785fb) ($1350, 3 BR, 1 BA, Bend PM)
 
 </details>
 
