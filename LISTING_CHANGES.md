@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-16. 141 listings from 16 companies. Every source answered.
+Latest run: 2026-12-17. 139 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,24 @@ Latest run: 2026-12-16. 141 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-08 to 2026-12-16. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-09 to 2026-12-17. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-17
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Mountain View | 0 | 1 |
+| Plus | 0 | 1 |
+
+<details>
+<summary>2 listings</summary>
+
+- removed: [2521 NE Cretia Ct, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/582c3da6-6a81-485f-9a2b-bfde343c48da) ($2300, 3 BR, 2.5 BA, Plus)
+- removed: [65145 76th Street, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41888f22-de9b-4850-b32c-52ac85836111) ($4250, 4 BR, 3.5 BA, Mountain View)
+
+</details>
 
 ### 2026-12-16
 
@@ -146,35 +161,6 @@ A removed listing's link will usually no longer resolve: the company takes the p
 - removed: [3334 NW Bungalow Dr., Bend, OR 97703](https://velocitypm.appfolio.com/listings/detail/15208c8c-7532-422b-a200-997eb375fd4e) ($3395, 4 BR, 3 BA, Velocity)
 - removed: [524 NE Olney Ave Unit 2, Bend, OR 97701](https://pmicentraloregon.rentvine.com/public/listings/22) ($1500, 1 BR, 1 BA, PMI)
 - removed: [60868 SE Sweet Pea Dr, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/cd7f9fbc-012f-46d3-92e3-027219a3b156) ($2750, 3 BR, 2 BA, Elevation)
-
-</details>
-
-### 2026-12-09
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 3 | 1 |
-| Elevation | 0 | 2 |
-| High Country | 0 | 1 |
-| Plus | 2 | 0 |
-| Superior | 0 | 2 |
-| Velocity | 0 | 1 |
-
-<details>
-<summary>12 listings</summary>
-
-- added: [1332 NE Tucson Ave, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/9c102ed5-f0cf-47b5-9cb4-15b04f7579ee) ($1795, 2 BR, 1.5 BA, Plus)
-- added: [1459 NW Albany - 33, Bend, OR 97703](https://bend.appfolio.com/listings/detail/7485f557-3b05-44b7-aaef-07213472840c) ($1595, 3 BR, 1 BA, Bend PM)
-- added: [20655 Cooley Rd Unit B, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/9325f19a-562f-479d-a409-3a551077bbd7) ($1100, 0 BR, 1 BA, Plus)
-- added: [38 SW 15th St. - 08, Bend, OR 97702](https://bend.appfolio.com/listings/detail/3e67cb45-7173-417a-80a0-2e4be01e5e4f) ($1395, 2 BR, 1 BA, Bend PM)
-- added: [61550 Brosterhous Rd. - 08, Bend, OR 97702](https://bend.appfolio.com/listings/detail/199b9ae7-376f-484b-8e92-194ccceff2d5) ($1350, 2 BR, 1 BA, Bend PM)
-- removed: [2111 NW Awbrey Rd - 1 , Bend, OR 97703](https://bend.appfolio.com/listings/detail/58ffbb1a-b7bd-4302-b245-24b5ee6aa2d1) ($2600, 2 BR, 1.5 BA, Bend PM)
-- removed: [21241 SE Golden Market Lane, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/29ba44c5-68c5-4371-9953-bc36fac76ab9) ($2900, 3 BR, 2.5 BA, Elevation)
-- removed: [245 SW James Drive, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/a3ac8d05-953d-4a08-a877-056af6adf27f) ($2300, 3 BR, 2 BA, Elevation)
-- removed: [61184 Bachelor View Rd, Bend, OR 97702](https://asuperior.appfolio.com/listings/detail/7fa5637e-a477-47e3-a0e5-49d6286cf3af) ($3995, 3 BR, 2.5 BA, Superior)
-- removed: [631 SE Wilson Ave. - #2, Bend, OR 97702](https://velocitypm.appfolio.com/listings/detail/ce086903-dd4d-457e-8ad5-46dee9c1163e) ($1950, 2 BR, 2.5 BA, Velocity)
-- removed: [63266 Newhall Pl., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/1a90777f-7c63-4bc2-ac9b-f68fa1bce277) ($2795, 3 BR, 2 BA, Superior)
-- removed: [652 se Gleneden Pl., Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/17f8248a-5482-452e-94a2-9a84398b9e75) ($2795, 4 BR, 2.5 BA, High Country)
 
 </details>
 
