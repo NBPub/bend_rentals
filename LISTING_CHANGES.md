@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-17. 139 listings from 16 companies. Every source answered.
+Latest run: 2026-12-18. 141 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,27 @@ Latest run: 2026-12-17. 139 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-09 to 2026-12-17. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-10 to 2026-12-18. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-18
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 2 | 0 |
+| Plus | 1 | 0 |
+| Superior | 0 | 1 |
+
+<details>
+<summary>4 listings</summary>
+
+- added: [529 SE Wilson, Bend, OR 97702](https://bend.appfolio.com/listings/detail/ec09d9a4-446f-44a0-b5ce-d0965c4e0550) ($1695, 2 BR, 1 BA, Bend PM)
+- added: [61550 Brosterhous Rd. - 02, Bend, OR 97702](https://bend.appfolio.com/listings/detail/9547667a-5558-40a0-b569-e9b2b5426419) ($1395, 2 BR, 1 BA, Bend PM)
+- added: [63357 NW Britta Street #2, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/02b9a968-c3b2-4cde-80bc-eb134c7f91ab) ($1795, 2 BR, 2.5 BA, Plus)
+- removed: [817 NW Federal St., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/393fbabc-b6a4-4a5b-9657-4f81e2769e20) ($1895, 2 BR, 1 BA, Superior)
+
+</details>
 
 ### 2026-12-17
 
@@ -128,39 +146,6 @@ A removed listing's link will usually no longer resolve: the company takes the p
 - removed: [1529 NW Portland Ave - A, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/62315115-78da-48bc-a4e2-b6e3953582e4) ($1495, 2 BR, 1 BA, Mountain View)
 - removed: [20593 SE Slate Ave., Bend, OR 97702](https://bend.appfolio.com/listings/detail/6a41f834-6e22-4b92-adef-65f2da742af8) ($2695, 3 BR, 2.5 BA, Bend PM)
 - removed: [20661 Tango Creek Ave, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/de2eaa03-5502-4c0b-a7c7-1ecbe8d71644) ($2795, 4 BR, 3 BA, Mountain View)
-
-</details>
-
-### 2026-12-10
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Elevation | 0 | 1 |
-| High Country | 1 | 0 |
-| High Desert | 0 | 1 |
-| Mountain View | 3 | 0 |
-| PMI | 0 | 1 |
-| Plus | 0 | 1 |
-| Utopia | 3 | 0 |
-| Velocity | 2 | 1 |
-
-<details>
-<summary>14 listings</summary>
-
-- added: [1000 NE Butler Market Rd - 17, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/d880e73d-e3de-4505-b8c8-55f74d021ad4) ($1395, 1 BR, 1 BA, Mountain View)
-- added: [20484 SE Byron Avenue, Bend, OR 97702](https://highcountrypropmgmt.appfolio.com/listings/detail/e42d08a0-2429-40e7-b817-baf9df81f12d) ($2695, 3 BR, 2.5 BA, High Country)
-- added: [2064 NW Black Pines Pl #1, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/2e50ce5b-2080-4986-9ce8-90b56384c16d) ($1895, 2 BR, 1 BA, Mountain View)
-- added: [2207 NW Deschutes Pl., Bend, OR 97703](https://utopiamanagement.appfolio.com/listings/detail/7e44dc84-5575-41b8-a084-0a183ef1155b) ($1795, 2 BR, 1 BA, Utopia)
-- added: [2221 NE Holliday Avenue, Unit 4, Bend, OR 97701](https://utopiamanagement.appfolio.com/listings/detail/f81cc4b9-be25-4df0-8e8c-7de84c586484) ($1595, 2 BR, 1 BA, Utopia)
-- added: [60475 Hedgewood Ln, Bend, OR 97702](https://utopiamanagement.appfolio.com/listings/detail/760be320-98d3-4cac-844a-6d53b6d9873e) ($2595, 3 BR, 2.5 BA, Utopia)
-- added: [63422 Conger Ct., Bend, OR 97701](https://velocitypm.appfolio.com/listings/detail/11bd66d6-ae2b-400d-a0b2-85eca73e7d73) ($2695, 3 BR, 2 BA, Velocity)
-- added: [750 SE Douglas St. #2, Bend, OR 97702](https://velocitypm.appfolio.com/listings/detail/fa8bd465-229c-425c-a951-b7cf886f7f5d) ($2100, 2 BR, 1 BA, Velocity)
-- added: [80 NW Riverside Blvd #4, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/6f281cb3-05ad-4a27-b05b-2b21d40e5ad2) ($1545, 1 BR, 1 BA, Mountain View)
-- removed: [1519 NW Juniper #4, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/2ec47e87-4fce-41fe-bc1f-7fccfc2d99b4) ($1500, 1 BR, 1 BA, Plus)
-- removed: [20077 Beth Ave Unit 3, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/37c1d16f-2358-4316-8654-4d47046e33b8) ($1850, 2 BR, 2.5 BA, High Desert)
-- removed: [3334 NW Bungalow Dr., Bend, OR 97703](https://velocitypm.appfolio.com/listings/detail/15208c8c-7532-422b-a200-997eb375fd4e) ($3395, 4 BR, 3 BA, Velocity)
-- removed: [524 NE Olney Ave Unit 2, Bend, OR 97701](https://pmicentraloregon.rentvine.com/public/listings/22) ($1500, 1 BR, 1 BA, PMI)
-- removed: [60868 SE Sweet Pea Dr, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/cd7f9fbc-012f-46d3-92e3-027219a3b156) ($2750, 3 BR, 2 BA, Elevation)
 
 </details>
 

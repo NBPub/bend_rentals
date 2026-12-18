@@ -1356,6 +1356,11 @@
   "lon": "-121.3184080",
   "address": "525 NW Broadway, Bend, OR 97703"
  },
+ "529 se wilson bend or 97702": {
+  "lat": "44.04423013471",
+  "lon": "-121.297978559377",
+  "address": "529 SE Wilson, Bend, OR 97702"
+ },
  "532 nw sisemore bend or 97703": {
   "lat": "44.0556332",
   "lon": "-121.3112892",
@@ -1605,6 +1610,11 @@
   "lon": "-121.303919219265",
   "address": "61546 SE Lucia St. - #2, Bend, OR 97702"
  },
+ "61550 brosterhous rd - 02 bend or 97702": {
+  "lat": "44.0354184",
+  "lon": "-121.3031614",
+  "address": "61550 Brosterhous Rd. - 02, Bend, OR 97702"
+ },
  "61550 brosterhous rd - 07 bend or 97702": {
   "lat": "44.0354184",
   "lon": "-121.3031614",
@@ -1782,6 +1792,11 @@
   "lat": "44.099674078054",
   "lon": "-121.308808033503",
   "address": "63339 NW Britta #4, Bend, OR 97701"
+ },
+ "63357 nw britta street 2 bend or 97701": {
+  "lat": "44.100097926867",
+  "lon": "-121.308778048342",
+  "address": "63357 NW Britta Street #2, Bend, OR 97701"
  },
  "63422 conger ct bend or 97701": {
   "lat": "44.102791468431",
