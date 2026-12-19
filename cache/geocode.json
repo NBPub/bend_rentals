@@ -1625,6 +1625,11 @@
   "lon": "-121.3031603",
   "address": "61550 Brosterhous Rd. - 08, Bend, OR 97702"
  },
+ "61550 brosterhous rd - 17 bend or 97702": {
+  "lat": "44.0354163",
+  "lon": "-121.3031603",
+  "address": "61550 Brosterhous Rd. - 17, Bend, OR 97702"
+ },
  "61550 brosterhous rd - 38 bend or 97702": {
   "lat": "44.0354184",
   "lon": "-121.3031614",
@@ -1867,6 +1872,11 @@
   "lat": "44.044366970405",
   "lon": "-121.295030383879",
   "address": "698 SE Centennial Ave, Bend, OR 97702"
+ },
+ "70 ne cessna dr 2 bend or 97701": {
+  "lat": "44.0527348",
+  "lon": "-121.2764285",
+  "address": "70 NE Cessna Dr #2, Bend, OR 97701"
  },
  "715 nw ogden bend or 97703": {
   "lat": "44.0631851",
