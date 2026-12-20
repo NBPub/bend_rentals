@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-19. 140 listings from 16 companies. Every source answered.
+Latest run: 2026-12-20. 140 listings from 16 companies. 1 source did not answer and its listings are the ones published previously: Preferred Residential (1 day behind).
 
 **Contents**
 
@@ -15,9 +15,13 @@ Latest run: 2026-12-19. 140 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-11 to 2026-12-19. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-12 to 2026-12-20. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-20
+
+No listings added or removed since 2026-12-19.
 
 ### 2026-12-19
 
@@ -126,19 +130,6 @@ A removed listing's link will usually no longer resolve: the company takes the p
 <summary>1 listing</summary>
 
 - removed: [847 NE Locksley Drive, Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/1060e29a-da30-4043-b5ba-7bb3ce0c6e62) ($2575, 4 BR, 2.5 BA, High Country)
-
-</details>
-
-### 2026-12-12
-
-| Company | Added | Removed |
-|---|---:|---:|
-| PMI | 1 | 0 |
-
-<details>
-<summary>1 listing</summary>
-
-- added: [3094 Northeast Quiet Canyon Drive, Bend, OR 97701](https://pmicentraloregon.rentvine.com/public/listings/248) ($3500, 3 BR, 3 BA, PMI)
 
 </details>
 
