@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-20. 140 listings from 16 companies. 1 source did not answer and its listings are the ones published previously: Preferred Residential (1 day behind).
+Latest run: 2026-12-21. 141 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,26 @@ Latest run: 2026-12-20. 140 listings from 16 companies. 1 source did not answer 
 
 ## Recent changes
 
-Covering 7 days, 2026-12-12 to 2026-12-20. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-13 to 2026-12-21. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-21
+
+| Company | Added | Removed |
+|---|---:|---:|
+| High Desert | 1 | 0 |
+| Lifestyles | 0 | 1 |
+| Mountain View | 1 | 0 |
+
+<details>
+<summary>3 listings</summary>
+
+- added: [20557 Gloucester Ln., Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/ba26e78d-eeb5-43ca-b60d-85c29eaac9d8) ($2550, 3 BR, 3 BA, Mountain View)
+- added: [61616 SE Quill Place, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/6b83c1a9-7845-401e-bca2-001ccb161ded) ($2395, 3 BR, 2.5 BA, High Desert)
+- removed: [1550 NW Milwaukee Ave. C-10, Bend, OR 97703](https://lifestylesrealty.appfolio.com/listings/detail/1c7c0fbb-1afe-4f3c-b957-ac6c6d68bf28) ($1645, 2 BR, 1 BA, Lifestyles)
+
+</details>
 
 ### 2026-12-20
 
@@ -120,31 +137,19 @@ No listings added or removed since 2026-12-19.
 
 </details>
 
-### 2026-12-13
-
-| Company | Added | Removed |
-|---|---:|---:|
-| High Country | 0 | 1 |
-
-<details>
-<summary>1 listing</summary>
-
-- removed: [847 NE Locksley Drive, Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/1060e29a-da30-4043-b5ba-7bb3ce0c6e62) ($2575, 4 BR, 2.5 BA, High Country)
-
-</details>
-
 ## Geocoding
 
-4 listing(s) have no coordinates and are listed below the map rather than placed on it.
+5 listing(s) have no coordinates and are listed below the map rather than placed on it.
 
 | Company | Address | Map |
 |---|---|---|
+| High Desert | 61616 SE Quill Place, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61616+SE+Quill+Place%2C+Bend%2C+OR+97702) |
 | Mountain View | 61304 SE Wizard Ln #9, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61304+SE+Wizard+Ln+%239%2C+Bend%2C+OR+97702) |
 | Mt. Bachelor | 63290 NW Ski Ln, Unit 1, Bend, OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=63290+NW+Ski+Ln%2C+Unit+1%2C+Bend%2C+OR+97703) |
 | Superior | 61525 Jennifer Ln. - #3, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61525+Jennifer+Ln.+-+%233%2C+Bend%2C+OR+97702) |
 | Trailhead | 1643 NW Knoll, Bend OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=1643+NW+Knoll%2C+Bend+OR+97703) |
 
-14 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
+15 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
 
 ## Stale listings
 

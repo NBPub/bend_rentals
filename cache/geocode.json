@@ -761,6 +761,11 @@
   "lon": "-121.2731052",
   "address": "2055 NE York Circle #1, Bend, OR 97701"
  },
+ "20557 gloucester ln bend or 97701": {
+  "lat": "44.0911230",
+  "lon": "-121.2965810",
+  "address": "20557 Gloucester Ln., Bend, OR 97701"
+ },
  "2058 nw black pines pl 1 bend or 97703": {
   "lat": "44.065689902334",
   "lon": "-121.343779407801",
@@ -1656,6 +1661,12 @@
   "lon": "?",
   "address": "61608 SE Quill Place, Bend, OR 97702",
   "failed_at": "2026-11-05"
+ },
+ "61616 se quill place bend or 97702": {
+  "lat": "?",
+  "lon": "?",
+  "address": "61616 SE Quill Place, Bend, OR 97702",
+  "failed_at": "2026-12-21"
  },
  "61618 se depot loop bend or 97702": {
   "lat": "44.0362317",
