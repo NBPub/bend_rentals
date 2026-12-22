@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-21. 141 listings from 16 companies. Every source answered.
+Latest run: 2026-12-22. 141 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,24 @@ Latest run: 2026-12-21. 141 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-13 to 2026-12-21. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-15 to 2026-12-22. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-22
+
+| Company | Added | Removed |
+|---|---:|---:|
+| High Country | 0 | 1 |
+| Plus | 1 | 0 |
+
+<details>
+<summary>2 listings</summary>
+
+- added: [1050 NE Butler Market Rd. #21, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/4845db1e-1690-4d69-bce7-57357bedfff6) ($1995, 2 BR, 2.5 BA, Plus)
+- removed: [1863 NW Newport Hills Dr., Bend, OR 97703](https://highcountrypropmgmt.appfolio.com/listings/detail/14354926-de00-4e3a-a8a9-1cc75496897e) ($3695, 3 BR, 2 BA, High Country)
+
+</details>
 
 ### 2026-12-21
 
@@ -105,35 +120,6 @@ No listings added or removed since 2026-12-19.
 - added: [1615 NW Portland - #3, Bend, OR 97703](https://pluspmllc.appfolio.com/listings/detail/a298cf4a-9f4d-4a43-bdbd-e1ffc17b77ed) ($1395, 0 BR, 1 BA, Plus)
 - removed: [143 NW Revere Ave, #2, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/7cd01d10-a6af-4115-82bc-089b051c8c42) ($1595, 1 BR, 1 BA, Mountain View)
 - removed: [61089 Larkspur Loop, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/ce3b5f48-93a9-4a5e-9394-264ccb8630fc) ($2700, 3 BR, 2 BA, Elevation)
-
-</details>
-
-### 2026-12-15
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 2 | 1 |
-| Elevation | 1 | 0 |
-| Mountain View | 3 | 0 |
-| Mt. Bachelor | 1 | 2 |
-| Superior | 0 | 1 |
-| Trailhead | 0 | 1 |
-
-<details>
-<summary>12 listings</summary>
-
-- added: [1133 NW Wall Street - 260, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/083654c7-794d-4690-afff-bb05fd4c7d2f) ($2250, 1 BR, 1 BA, Mountain View)
-- added: [1579 NW Albany Ave - B, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/e2fe929a-fbfe-4c55-b904-23670df2710f) ($1695, 1 BR, 1 BA, Mountain View)
-- added: [21161 SE Golden Market Ln. - 2, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/6d778ddd-b40e-4688-bb83-ea59dc6a62cf) ($2595, 3 BR, 2.5 BA, Mountain View)
-- added: [24 SW 15th St. - 32, Bend, OR 97702](https://bend.appfolio.com/listings/detail/3bb432fa-71fd-4297-a338-c3f799b621ff) ($1095, 0 BR, 1 BA, Bend PM)
-- added: [60214 Cinder Butte Rd., Bend, OR 97702](https://bend.appfolio.com/listings/detail/f68bba43-fdc7-4c23-a426-5a27a66140a6) ($1995, 2 BR, 2 BA, Bend PM)
-- added: [61089 Larkspur Loop, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/ce3b5f48-93a9-4a5e-9394-264ccb8630fc) ($2700, 3 BR, 2 BA, Elevation)
-- added: [63290 NW Ski Ln, Unit 1, Bend, OR 97703](https://mtbachpm.appfolio.com/listings/detail/717a53db-8bc1-4679-922e-61541aeb0989) ($2500, 2 BR, 2.5 BA, Mt. Bachelor)
-- removed: [1469 NW Kingston , Bend, OR 97703](https://bend.appfolio.com/listings/detail/370c18df-b926-4f17-91b0-66b01aa2eedf) ($2095, 3 BR, 2 BA, Bend PM)
-- removed: [20082 SW Porter Place, Bend OR 97702](https://www.trailheadpropertymanagement.com/portfolio-1/7skzwc5x2lt3m3s-ddc8l-zr9mp-63mfg-gny8k-xd5by-wrn37-993e9-jgzrz) ($1995, 3 BR, ? BA, Trailhead)
-- removed: [20289 NW Hardy Rd # 1, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/8b23bd5a-23e5-48f4-ab95-59d4f6eaa6d0) ($1995, 2 BR, 2 BA, Superior)
-- removed: [61540 Lucia St , Unit 1, Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/f6fd7d7e-f455-41e9-8580-962f06bbd930) ($2195, 2 BR, 2.5 BA, Mt. Bachelor)
-- removed: [63273 SKI LANE , Unit 1, Bend, OR 97703](https://mtbachpm.appfolio.com/listings/detail/6f38af63-62de-4fbb-94b6-bedb74330e45) ($2325, 2 BR, 2.5 BA, Mt. Bachelor)
 
 </details>
 
