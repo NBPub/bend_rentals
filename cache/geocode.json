@@ -89,6 +89,16 @@
   "lon": "-121.3090442",
   "address": "111 NW Hawthorne Avenue #2, Bend, OR 97703"
  },
+ "1116 nw portland ave - 1a unit 1a bend or 97703": {
+  "lat": "44.0643731",
+  "lon": "-121.3281270",
+  "address": "1116 NW Portland Ave - 1A, Unit 1A, Bend, OR 97703"
+ },
+ "1116 nw portland ave - 1b unit 3b bend or 97703": {
+  "lat": "44.0643731",
+  "lon": "-121.3281270",
+  "address": "1116 NW Portland Ave - 1B, Unit 3B, Bend, OR 97703"
+ },
  "1117 nw milwaukee ave bend or 97703": {
   "lat": "44.0614723",
   "lon": "-121.3281985",
@@ -368,7 +378,7 @@
   "lat": "?",
   "lon": "?",
   "address": "1643 NW Knoll, Bend OR 97703",
-  "failed_at": "2026-11-23"
+  "failed_at": "2026-12-23"
  },
  "1663 nw elgin ave bend or 97703": {
   "lat": "44.0549749",
@@ -484,6 +494,11 @@
   "lat": "44.082011507958",
   "lon": "-121.277318997806",
   "address": "1870 Northeast Monroe Avenue, Bend, OR 97701"
+ },
+ "19085 saddleback ln bend or 97703": {
+  "lat": "44.098683761867",
+  "lon": "-121.370729290043",
+  "address": "19085 Saddleback Ln., Bend, OR 97703"
  },
  "1909 ne bear creek 2 bend or 97701": {
   "lat": "44.051301191985",
@@ -980,6 +995,11 @@
   "lat": "44.0877515",
   "lon": "-121.2609794",
   "address": "21271 Thornhill Lane, Bend, OR 97701"
+ },
+ "21286 ne beall dr bend or 97701": {
+  "lat": "44.076660296207",
+  "lon": "-121.258994420423",
+  "address": "21286 NE Beall Dr., Bend, OR 97701"
  },
  "21375 ne kristin court bend or 97701": {
   "lat": "44.078692054753",

@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-22. 141 listings from 16 companies. Every source answered.
+Latest run: 2026-12-23. 143 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,30 @@ Latest run: 2026-12-22. 141 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-15 to 2026-12-22. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-16 to 2026-12-23. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-23
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Elevation | 2 | 0 |
+| High Country | 1 | 0 |
+| Mountain View | 0 | 1 |
+| Superior | 1 | 1 |
+
+<details>
+<summary>6 listings</summary>
+
+- added: [1116 NW Portland Ave - 1A, Unit 1A, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/4906889f-0775-4498-9420-811293def6e9) ($2200, 2 BR, 1 BA, Elevation)
+- added: [1116 NW Portland Ave - 1B, Unit 3B, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/87846e41-87be-4a72-82cf-2ce3e19ebc4f) ($2400, 2 BR, 2 BA, Elevation)
+- added: [19085 Saddleback Ln., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/990a08ef-d2f1-42a4-9933-4779f48cb6e1) ($2835, 3 BR, 2.5 BA, Superior)
+- added: [21286 NE Beall Dr., Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/3c52c09b-74ab-4da2-ab3d-59969cc82397) ($2695, 4 BR, 2.5 BA, High Country)
+- removed: [427 NE Thurston Ave B8, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/2cf70866-7f96-4ea5-bdeb-e9082cc5b759) ($1795, 3 BR, 1.5 BA, Mountain View)
+- removed: [723 NW Harmon Blvd, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/40807143-9011-4a5c-b4f6-1d404f1c4dcb) ($2495, 1 BR, 1.5 BA, Superior)
+
+</details>
 
 ### 2026-12-22
 
@@ -103,23 +124,6 @@ No listings added or removed since 2026-12-19.
 
 - removed: [2521 NE Cretia Ct, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/582c3da6-6a81-485f-9a2b-bfde343c48da) ($2300, 3 BR, 2.5 BA, Plus)
 - removed: [65145 76th Street, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41888f22-de9b-4850-b32c-52ac85836111) ($4250, 4 BR, 3.5 BA, Mountain View)
-
-</details>
-
-### 2026-12-16
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Elevation | 0 | 1 |
-| Mountain View | 0 | 1 |
-| Plus | 1 | 0 |
-
-<details>
-<summary>3 listings</summary>
-
-- added: [1615 NW Portland - #3, Bend, OR 97703](https://pluspmllc.appfolio.com/listings/detail/a298cf4a-9f4d-4a43-bdbd-e1ffc17b77ed) ($1395, 0 BR, 1 BA, Plus)
-- removed: [143 NW Revere Ave, #2, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/7cd01d10-a6af-4115-82bc-089b051c8c42) ($1595, 1 BR, 1 BA, Mountain View)
-- removed: [61089 Larkspur Loop, Bend, OR 97702](https://elevationpropmgmt.appfolio.com/listings/detail/ce3b5f48-93a9-4a5e-9394-264ccb8630fc) ($2700, 3 BR, 2 BA, Elevation)
 
 </details>
 
