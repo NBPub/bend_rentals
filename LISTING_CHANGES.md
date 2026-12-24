@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-23. 143 listings from 16 companies. Every source answered.
+Latest run: 2026-12-24. 143 listings from 16 companies. 1 source did not answer and its listings are the ones published previously: Preferred Residential (1 day behind).
 
 **Contents**
 
@@ -15,9 +15,26 @@ Latest run: 2026-12-23. 143 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-16 to 2026-12-23. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-17 to 2026-12-24. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-24
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 0 | 1 |
+| Elevation | 2 | 1 |
+
+<details>
+<summary>4 listings</summary>
+
+- added: [1142 NW Federal St Unit 1, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/0abaa5ca-e2d7-4f4e-91be-53e68da6bf7d) ($2400, 3 BR, 2 BA, Elevation)
+- added: [1517 NW Mt Washington Dr, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/ff5e2d25-dcaf-42a5-bc30-9b6bc6bad46e) ($4000, 3 BR, 2 BA, Elevation)
+- removed: [24 SW 15th St. - 32, Bend, OR 97702](https://bend.appfolio.com/listings/detail/3bb432fa-71fd-4297-a338-c3f799b621ff) ($1095, 0 BR, 1 BA, Bend PM)
+- removed: [2485 NW Todds Crest Dr, Unit 2, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/81918d76-5672-41b3-8f0b-2f91125647be) ($1875, 1 BR, 1 BA, Elevation)
+
+</details>
 
 ### 2026-12-23
 
@@ -109,21 +126,6 @@ No listings added or removed since 2026-12-19.
 - added: [61550 Brosterhous Rd. - 02, Bend, OR 97702](https://bend.appfolio.com/listings/detail/9547667a-5558-40a0-b569-e9b2b5426419) ($1395, 2 BR, 1 BA, Bend PM)
 - added: [63357 NW Britta Street #2, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/02b9a968-c3b2-4cde-80bc-eb134c7f91ab) ($1795, 2 BR, 2.5 BA, Plus)
 - removed: [817 NW Federal St., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/393fbabc-b6a4-4a5b-9657-4f81e2769e20) ($1895, 2 BR, 1 BA, Superior)
-
-</details>
-
-### 2026-12-17
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Mountain View | 0 | 1 |
-| Plus | 0 | 1 |
-
-<details>
-<summary>2 listings</summary>
-
-- removed: [2521 NE Cretia Ct, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/582c3da6-6a81-485f-9a2b-bfde343c48da) ($2300, 3 BR, 2.5 BA, Plus)
-- removed: [65145 76th Street, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/41888f22-de9b-4850-b32c-52ac85836111) ($4250, 4 BR, 3.5 BA, Mountain View)
 
 </details>
 

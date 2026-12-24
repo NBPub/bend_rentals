@@ -124,6 +124,11 @@
   "lon": "-121.3127099",
   "address": "1133 NW Wall Street - 260, Bend, OR 97703"
  },
+ "1142 nw federal st unit 1 bend or 97703": {
+  "lat": "44.0604016",
+  "lon": "-121.3258299",
+  "address": "1142 NW Federal St Unit 1, Bend, OR 97703"
+ },
  "1145 nw knoxville - 1145 bend or 97703": {
   "lat": "44.0604614",
   "lon": "-121.3374065",
@@ -278,6 +283,11 @@
   "lat": "44.0654310",
   "lon": "-121.2591130",
   "address": "1506 NE Covington Lane , Bend, OR 97701"
+ },
+ "1517 nw mt washington dr bend or 97703": {
+  "lat": "44.0748807",
+  "lon": "-121.3194316",
+  "address": "1517 NW Mt Washington Dr, Bend, OR 97703"
  },
  "1519 nw juniper 4 bend or 97701": {
   "lat": "44.0636718",
