@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-24. 143 listings from 16 companies. 1 source did not answer and its listings are the ones published previously: Preferred Residential (1 day behind).
+Latest run: 2026-12-25. 143 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,13 @@ Latest run: 2026-12-24. 143 listings from 16 companies. 1 source did not answer 
 
 ## Recent changes
 
-Covering 7 days, 2026-12-17 to 2026-12-24. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-18 to 2026-12-25. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-25
+
+No listings added or removed since 2026-12-24.
 
 ### 2026-12-24
 
@@ -108,24 +112,6 @@ No listings added or removed since 2026-12-19.
 - removed: [1749 NE Lotus Dr #2, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/27952459-d15c-4c29-8e25-4ec5032e720c) ($2095, 3 BR, 2.5 BA, Mountain View)
 - removed: [20429 Dixie Ct., Bend, OR 97702](https://bend.appfolio.com/listings/detail/8efe9c08-df8f-40cd-8077-540d89c00e57) ($2195, 3 BR, 2.5 BA, Bend PM)
 - removed: [62908 NE Nolan Street, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/610452ba-6950-4316-b2ce-5e7a9571b799) ($2795, 3 BR, 2.5 BA, Mountain View)
-
-</details>
-
-### 2026-12-18
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 2 | 0 |
-| Plus | 1 | 0 |
-| Superior | 0 | 1 |
-
-<details>
-<summary>4 listings</summary>
-
-- added: [529 SE Wilson, Bend, OR 97702](https://bend.appfolio.com/listings/detail/ec09d9a4-446f-44a0-b5ce-d0965c4e0550) ($1695, 2 BR, 1 BA, Bend PM)
-- added: [61550 Brosterhous Rd. - 02, Bend, OR 97702](https://bend.appfolio.com/listings/detail/9547667a-5558-40a0-b569-e9b2b5426419) ($1395, 2 BR, 1 BA, Bend PM)
-- added: [63357 NW Britta Street #2, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/02b9a968-c3b2-4cde-80bc-eb134c7f91ab) ($1795, 2 BR, 2.5 BA, Plus)
-- removed: [817 NW Federal St., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/393fbabc-b6a4-4a5b-9657-4f81e2769e20) ($1895, 2 BR, 1 BA, Superior)
 
 </details>
 
