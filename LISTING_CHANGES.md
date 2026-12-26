@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-25. 143 listings from 16 companies. Every source answered.
+Latest run: 2026-12-26. 143 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,13 @@ Latest run: 2026-12-25. 143 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-18 to 2026-12-25. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-19 to 2026-12-26. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-26
+
+No listings added or removed since 2026-12-25.
 
 ### 2026-12-25
 
@@ -96,24 +100,6 @@ No listings added or removed since 2026-12-24.
 ### 2026-12-20
 
 No listings added or removed since 2026-12-19.
-
-### 2026-12-19
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 1 | 1 |
-| Mountain View | 1 | 2 |
-
-<details>
-<summary>5 listings</summary>
-
-- added: [61550 Brosterhous Rd. - 17, Bend, OR 97702](https://bend.appfolio.com/listings/detail/2f530f7e-a9df-4d30-af77-73b26d11f2e8) ($1350, 2 BR, 1 BA, Bend PM)
-- added: [70 NE Cessna Dr #2, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/6e160c28-e9be-4e55-9c30-3d6f4174708b) ($1595, 1 BR, 1 BA, Mountain View)
-- removed: [1749 NE Lotus Dr #2, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/27952459-d15c-4c29-8e25-4ec5032e720c) ($2095, 3 BR, 2.5 BA, Mountain View)
-- removed: [20429 Dixie Ct., Bend, OR 97702](https://bend.appfolio.com/listings/detail/8efe9c08-df8f-40cd-8077-540d89c00e57) ($2195, 3 BR, 2.5 BA, Bend PM)
-- removed: [62908 NE Nolan Street, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/610452ba-6950-4316-b2ce-5e7a9571b799) ($2795, 3 BR, 2.5 BA, Mountain View)
-
-</details>
 
 ## Geocoding
 
