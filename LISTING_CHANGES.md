@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-26. 143 listings from 16 companies. Every source answered.
+Latest run: 2026-12-27. 143 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,13 @@ Latest run: 2026-12-26. 143 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-19 to 2026-12-26. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-20 to 2026-12-27. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-27
+
+No listings added or removed since 2026-12-26.
 
 ### 2026-12-26
 
@@ -96,10 +100,6 @@ No listings added or removed since 2026-12-24.
 - removed: [1550 NW Milwaukee Ave. C-10, Bend, OR 97703](https://lifestylesrealty.appfolio.com/listings/detail/1c7c0fbb-1afe-4f3c-b957-ac6c6d68bf28) ($1645, 2 BR, 1 BA, Lifestyles)
 
 </details>
-
-### 2026-12-20
-
-No listings added or removed since 2026-12-19.
 
 ## Geocoding
 
