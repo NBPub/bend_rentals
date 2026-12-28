@@ -309,6 +309,11 @@
   "lon": "-121.3353503",
   "address": "1529 NW Portland Ave - B, Bend, OR 97701"
  },
+ "1529 nw portland ave - e bend or 97701": {
+  "lat": "44.0640738",
+  "lon": "-121.3350182",
+  "address": "1529 NW Portland Ave - E, Bend, OR 97701"
+ },
  "1529 sw knoll ave bend or 97702": {
   "lat": "44.0502407",
   "lon": "-121.3341777",
@@ -363,6 +368,11 @@
   "lat": "44.0642650",
   "lon": "-121.3169360",
   "address": "1601 NW 3rd St., #5, Bend, OR 97703"
+ },
+ "1603 nw milwaukee avenue 1 bend or 97701": {
+  "lat": "44.061485978591",
+  "lon": "-121.335833776054",
+  "address": "1603 NW Milwaukee Avenue 1, Bend, OR 97701"
  },
  "1605 nw 1st st bend or 97703": {
   "lat": "44.0643198",
@@ -876,6 +886,11 @@
   "lon": "-121.2862979",
   "address": "20685 SE Iron Horse Ln, Bend, OR 97702"
  },
+ "2070 nw black pines pl 1 bend or 97703": {
+  "lat": "44.065691121834",
+  "lon": "-121.343873560392",
+  "address": "2070 NW Black Pines Pl #1, Bend, OR 97703"
+ },
  "2070 nw monterey pines dr - 2 bend or 97703": {
   "lat": "44.0644822",
   "lon": "-121.3419451",
@@ -1250,6 +1265,11 @@
   "lat": "44.0848160",
   "lon": "-121.2624740",
   "address": "3265 NE Bain St , Bend, OR 97701"
+ },
+ "33 ne cessna dr 1 bend or 97701": {
+  "lat": "44.0527348",
+  "lon": "-121.2764285",
+  "address": "33 NE Cessna Dr #1, Bend, OR 97701"
  },
  "330 se 15th st 11 bend or 97702": {
   "lat": "44.0466414",

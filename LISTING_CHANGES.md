@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-27. 143 listings from 16 companies. Every source answered.
+Latest run: 2026-12-28. 146 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,28 @@ Latest run: 2026-12-27. 143 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-20 to 2026-12-27. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-21 to 2026-12-28. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-28
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Bend PM | 0 | 1 |
+| Elevation | 1 | 0 |
+| Mountain View | 3 | 0 |
+
+<details>
+<summary>5 listings</summary>
+
+- added: [1529 NW Portland Ave - E, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/8f2a4054-1942-4c7b-9ba4-14ce1a74aa6d) ($1275, 0 BR, 1 BA, Mountain View)
+- added: [1603 NW Milwaukee Avenue 1, Bend, OR 97701](https://elevationpropmgmt.appfolio.com/listings/detail/543381ff-ea15-4002-8baa-6553fe2f6ca4) ($3500, 3 BR, 2.5 BA, Elevation)
+- added: [2070 NW Black Pines Pl #1, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/520931f7-ec1b-4c9d-9eed-b3e5f29b9987) ($1795, 2 BR, 1 BA, Mountain View)
+- added: [33 NE Cessna Dr #1, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/5e0d1a51-d78c-4f52-b3fb-fb92129afa2c) ($2575, 3 BR, 2.5 BA, Mountain View)
+- removed: [529 SE Wilson, Bend, OR 97702](https://bend.appfolio.com/listings/detail/ec09d9a4-446f-44a0-b5ce-d0965c4e0550) ($1695, 2 BR, 1 BA, Bend PM)
+
+</details>
 
 ### 2026-12-27
 
@@ -81,23 +100,6 @@ No listings added or removed since 2026-12-24.
 
 - added: [1050 NE Butler Market Rd. #21, Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/4845db1e-1690-4d69-bce7-57357bedfff6) ($1995, 2 BR, 2.5 BA, Plus)
 - removed: [1863 NW Newport Hills Dr., Bend, OR 97703](https://highcountrypropmgmt.appfolio.com/listings/detail/14354926-de00-4e3a-a8a9-1cc75496897e) ($3695, 3 BR, 2 BA, High Country)
-
-</details>
-
-### 2026-12-21
-
-| Company | Added | Removed |
-|---|---:|---:|
-| High Desert | 1 | 0 |
-| Lifestyles | 0 | 1 |
-| Mountain View | 1 | 0 |
-
-<details>
-<summary>3 listings</summary>
-
-- added: [20557 Gloucester Ln., Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/ba26e78d-eeb5-43ca-b60d-85c29eaac9d8) ($2550, 3 BR, 3 BA, Mountain View)
-- added: [61616 SE Quill Place, Bend, OR 97702](https://highdesertpm.appfolio.com/listings/detail/6b83c1a9-7845-401e-bca2-001ccb161ded) ($2395, 3 BR, 2.5 BA, High Desert)
-- removed: [1550 NW Milwaukee Ave. C-10, Bend, OR 97703](https://lifestylesrealty.appfolio.com/listings/detail/1c7c0fbb-1afe-4f3c-b957-ac6c6d68bf28) ($1645, 2 BR, 1 BA, Lifestyles)
 
 </details>
 
