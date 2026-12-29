@@ -1645,6 +1645,12 @@
   "address": "61525 Jennifer Ln. - #3, Bend, OR 97702",
   "failed_at": "2026-12-12"
  },
+ "61532 se jennifer ln unit 1 bend or 97702": {
+  "lat": "?",
+  "lon": "?",
+  "address": "61532 SE Jennifer Ln, Unit 1, Bend, OR 97702",
+  "failed_at": "2026-12-29"
+ },
  "61539 aaron way bend or 97702": {
   "lat": "44.034311208283",
   "lon": "-121.299646601839",
