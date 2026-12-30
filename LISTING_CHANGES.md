@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-29. 144 listings from 16 companies. Every source answered.
+Latest run: 2026-12-30. 143 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,29 @@ Latest run: 2026-12-29. 144 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-22 to 2026-12-29. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-23 to 2026-12-30. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-30
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Mountain View | 1 | 0 |
+| Mt. Bachelor | 1 | 1 |
+| Plus | 0 | 1 |
+| Superior | 0 | 1 |
+
+<details>
+<summary>5 listings</summary>
+
+- added: [19600 Manzanita Ln, Bend, OR 97702](https://mtbachpm.appfolio.com/listings/detail/9146d955-503c-423b-8da1-da89dcc799eb) ($2850, 3 BR, 2 BA, Mt. Bachelor)
+- added: [63213 Jimbo Lane, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/4db33930-0862-4d38-aaa8-aa1aaa5eb767) ($2595, 3 BR, 2 BA, Mountain View)
+- removed: [1372 Whisper Ridge Dr , Unit 3, Bend, OR 97701](https://mtbachpm.appfolio.com/listings/detail/d12bdf4e-9245-4e15-ba88-5e11b975ba9d) ($1845, 2 BR, 1.5 BA, Mt. Bachelor)
+- removed: [1980 NE Zachary Ct., Bend, OR 97701](https://pluspmllc.appfolio.com/listings/detail/94a8cdba-d8fb-402a-83e2-1c575986534e) ($1995, 2 BR, 2.5 BA, Plus)
+- removed: [2342 NW 6th St., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/e6b829d5-46f5-4a9d-ae99-7f8391a75f5a) ($4000, 4 BR, 3.5 BA, Superior)
+
+</details>
 
 ### 2026-12-29
 
@@ -85,41 +105,21 @@ No listings added or removed since 2026-12-24.
 
 </details>
 
-### 2026-12-23
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Elevation | 2 | 0 |
-| High Country | 1 | 0 |
-| Mountain View | 0 | 1 |
-| Superior | 1 | 1 |
-
-<details>
-<summary>6 listings</summary>
-
-- added: [1116 NW Portland Ave - 1A, Unit 1A, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/4906889f-0775-4498-9420-811293def6e9) ($2200, 2 BR, 1 BA, Elevation)
-- added: [1116 NW Portland Ave - 1B, Unit 3B, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/87846e41-87be-4a72-82cf-2ce3e19ebc4f) ($2400, 2 BR, 2 BA, Elevation)
-- added: [19085 Saddleback Ln., Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/990a08ef-d2f1-42a4-9933-4779f48cb6e1) ($2835, 3 BR, 2.5 BA, Superior)
-- added: [21286 NE Beall Dr., Bend, OR 97701](https://highcountrypropmgmt.appfolio.com/listings/detail/3c52c09b-74ab-4da2-ab3d-59969cc82397) ($2695, 4 BR, 2.5 BA, High Country)
-- removed: [427 NE Thurston Ave B8, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/2cf70866-7f96-4ea5-bdeb-e9082cc5b759) ($1795, 3 BR, 1.5 BA, Mountain View)
-- removed: [723 NW Harmon Blvd, Bend, OR 97703](https://asuperior.appfolio.com/listings/detail/40807143-9011-4a5c-b4f6-1d404f1c4dcb) ($2495, 1 BR, 1.5 BA, Superior)
-
-</details>
-
 ## Geocoding
 
-6 listing(s) have no coordinates and are listed below the map rather than placed on it.
+7 listing(s) have no coordinates and are listed below the map rather than placed on it.
 
 | Company | Address | Map |
 |---|---|---|
 | High Desert | 61616 SE Quill Place, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61616+SE+Quill+Place%2C+Bend%2C+OR+97702) |
 | Mountain View | 61304 SE Wizard Ln #9, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61304+SE+Wizard+Ln+%239%2C+Bend%2C+OR+97702) |
+| Mountain View | 63213 Jimbo Lane, Bend, OR 97701 | [search](https://www.google.com/maps/search/?api=1&query=63213+Jimbo+Lane%2C+Bend%2C+OR+97701) |
 | Mt. Bachelor | 61532 SE Jennifer Ln, Unit 1, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61532+SE+Jennifer+Ln%2C+Unit+1%2C+Bend%2C+OR+97702) |
 | Mt. Bachelor | 63290 NW Ski Ln, Unit 1, Bend, OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=63290+NW+Ski+Ln%2C+Unit+1%2C+Bend%2C+OR+97703) |
 | Superior | 61525 Jennifer Ln. - #3, Bend, OR 97702 | [search](https://www.google.com/maps/search/?api=1&query=61525+Jennifer+Ln.+-+%233%2C+Bend%2C+OR+97702) |
 | Trailhead | 1643 NW Knoll, Bend OR 97703 | [search](https://www.google.com/maps/search/?api=1&query=1643+NW+Knoll%2C+Bend+OR+97703) |
 
-16 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
+17 address(es) are cached as unresolved; the oldest is already due and will be retried the next time its address appears in a listing.
 
 ## Stale listings
 

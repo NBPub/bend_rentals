@@ -550,6 +550,11 @@
   "lon": "-121.340361402949",
   "address": "1959 NW Rimrock Dr., Bend, OR 97703"
  },
+ "19600 manzanita ln bend or 97702": {
+  "lat": "43.998156779254",
+  "lon": "-121.342349008896",
+  "address": "19600 Manzanita Ln, Bend, OR 97702"
+ },
  "19607 pine hollow bend or 97702": {
   "lat": "44.0334563",
   "lon": "-121.3434443",
@@ -1814,6 +1819,12 @@
   "lat": "44.092807876317",
   "lon": "-121.274672245105",
   "address": "63150 Dakota Dr. , Bend, OR 97701"
+ },
+ "63213 jimbo lane bend or 97701": {
+  "lat": "?",
+  "lon": "?",
+  "address": "63213 Jimbo Lane, Bend, OR 97701",
+  "failed_at": "2026-12-30"
  },
  "63264 peale st bend or 97701": {
   "lat": "?",
