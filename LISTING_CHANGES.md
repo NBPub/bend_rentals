@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-30. 143 listings from 16 companies. Every source answered.
+Latest run: 2026-12-31. 143 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,23 @@ Latest run: 2026-12-30. 143 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-23 to 2026-12-30. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-24 to 2026-12-31. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2026-12-31
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Mountain View | 1 | 1 |
+
+<details>
+<summary>2 listings</summary>
+
+- added: [61717 Rigel Way, Bend, OR 97702](https://mountainviewpm.appfolio.com/listings/detail/3fe1ec0e-b6ea-464f-bd0a-87ecc8556ad1) ($2795, 3 BR, 2 BA, Mountain View)
+- removed: [2052 NW Black Pines Pl #2, Bend, OR 97703](https://mountainviewpm.appfolio.com/listings/detail/8b60602a-e2ce-4563-8285-4eb2739804d7) ($1795, 2 BR, 1 BA, Mountain View)
+
+</details>
 
 ### 2026-12-30
 
@@ -87,23 +101,6 @@ No listings added or removed since 2026-12-25.
 ### 2026-12-25
 
 No listings added or removed since 2026-12-24.
-
-### 2026-12-24
-
-| Company | Added | Removed |
-|---|---:|---:|
-| Bend PM | 0 | 1 |
-| Elevation | 2 | 1 |
-
-<details>
-<summary>4 listings</summary>
-
-- added: [1142 NW Federal St Unit 1, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/0abaa5ca-e2d7-4f4e-91be-53e68da6bf7d) ($2400, 3 BR, 2 BA, Elevation)
-- added: [1517 NW Mt Washington Dr, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/ff5e2d25-dcaf-42a5-bc30-9b6bc6bad46e) ($4000, 3 BR, 2 BA, Elevation)
-- removed: [24 SW 15th St. - 32, Bend, OR 97702](https://bend.appfolio.com/listings/detail/3bb432fa-71fd-4297-a338-c3f799b621ff) ($1095, 0 BR, 1 BA, Bend PM)
-- removed: [2485 NW Todds Crest Dr, Unit 2, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/81918d76-5672-41b3-8f0b-2f91125647be) ($1875, 1 BR, 1 BA, Elevation)
-
-</details>
 
 ## Geocoding
 
