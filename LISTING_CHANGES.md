@@ -2,7 +2,7 @@
 
 Generated on every scrape by [`build_changes.py`](build_changes.py). The complete record is [`data/listings.csv`](data/listings.csv) and its commit history; this is a readable summary of the last few days of it.
 
-Latest run: 2026-12-31. 143 listings from 16 companies. Every source answered.
+Latest run: 2027-01-01. 142 listings from 16 companies. Every source answered.
 
 **Contents**
 
@@ -15,9 +15,26 @@ Latest run: 2026-12-31. 143 listings from 16 companies. Every source answered.
 
 ## Recent changes
 
-Covering 7 days, 2026-12-24 to 2026-12-31. A shorter span than expected means git had less history to read than the window asked for.
+Covering 7 days, 2026-12-25 to 2027-01-01. A shorter span than expected means git had less history to read than the window asked for.
 
 A removed listing's link will usually no longer resolve: the company takes the page down when the property goes. The address and price are kept here so the record survives the link.
+
+### 2027-01-01
+
+| Company | Added | Removed |
+|---|---:|---:|
+| Elevation | 0 | 1 |
+| Lifestyles | 0 | 1 |
+| Mountain View | 1 | 0 |
+
+<details>
+<summary>3 listings</summary>
+
+- added: [2022 NE Neil Way #3, Bend, OR 97701](https://mountainviewpm.appfolio.com/listings/detail/0a3efee8-cdc8-485e-9ea2-f294a5e331e6) ($1595, 2 BR, 1.5 BA, Mountain View)
+- removed: [1517 NW Mt Washington Dr, Bend, OR 97703](https://elevationpropmgmt.appfolio.com/listings/detail/ff5e2d25-dcaf-42a5-bc30-9b6bc6bad46e) ($4000, 3 BR, 2 BA, Elevation)
+- removed: [686 SW Otter Way, Bend, OR 97702](https://lifestylesrealty.appfolio.com/listings/detail/fc57030d-2f7b-4949-be5d-7c7b7818a7b4) ($3500, 3 BR, 3 BA, Lifestyles)
+
+</details>
 
 ### 2026-12-31
 
@@ -97,10 +114,6 @@ No listings added or removed since 2026-12-26.
 ### 2026-12-26
 
 No listings added or removed since 2026-12-25.
-
-### 2026-12-25
-
-No listings added or removed since 2026-12-24.
 
 ## Geocoding
 
